@@ -1,7 +1,7 @@
 * Aderola Owaduge
-* Ismael Medina
-* Shahd Alghurbani
-* Marcella Houston
 * Aidan Bell
 * Anthony Sun
+* Ismael Medina
+* Marcella Houston
 * Raj Thakkar
+* Shahd Alghurbani

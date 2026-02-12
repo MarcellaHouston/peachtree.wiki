@@ -49,6 +49,7 @@ Endpoint: \[Post\] BACKEND/goals
 | ---------- | ---- | -------- | ----------------------------- |
 | start_date | Date | no       | Start date to get goals from. |
 | end_date   | Date | no       | End date to get goals from.   |
+
 Note: default behavior will return goals for the past 7 days.
 
 **Response body**
@@ -68,6 +69,7 @@ Header:
 | Parameter     | Value       |
 | ------------- | ----------- |
 | Authorization | \<user id\> |
+
 
 Request and response bodies will all be a string in JSON format.
 

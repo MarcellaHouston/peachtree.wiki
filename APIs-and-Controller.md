@@ -100,7 +100,7 @@ Endpoint: \[Post\] HANDLER/init
 | Key     | Type   | Required | Description                                                                     |
 | ------- | ------ | -------- | ------------------------------------------------------------------------------- |
 | purpose | string | yes      | Which voice input purpose is being requested. Must be one of: "creation", "log" |
-| audio   | media  | yes      | MP3 file for                                                                    |
+| audio   | media  | yes      | MP3 file for transcription                                                      |
 
 
 **Response body**

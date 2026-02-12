@@ -72,6 +72,7 @@ Endpoint: \[Post\] BACKEND/goals/update
 Note: this endpoint is also used to add a new object by leaving `id` blank.
 
 **Response body**
+
 No response body. Refer to status code for success status.
 
 ---
@@ -81,6 +82,7 @@ No response body. Refer to status code for success status.
 Endpoint: \[Post\] BACKEND/stt
 
 **Request body**
+
 No request body.
 
 **Response body**
@@ -102,6 +104,7 @@ Endpoint: \[Post\] HANDLER/init
 
 
 **Response body**
+
 No response body. Refer to status code for success status. Batch transcribe vs streaming transcribe tbd.
 
 ---

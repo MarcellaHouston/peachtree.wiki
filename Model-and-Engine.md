@@ -34,7 +34,7 @@
 - Parse voice transcript information to backend to be stored for later / adjust goal
 - Summarize week goal progress as weekly recaps, as well as end-of-day check-ins for modifying goal progress, etc.
 
-### Voice Hander (AWS?)
+### Voice Hander
 - Record user voice to send to the transcription API for transcribing
 - Forwards the transcription back to the backend
 

@@ -1,4 +1,3 @@
-# Getting Started
 ## 3rd Party Tools
 - [Ollama](https://ollama.com/)
 - [AWS](https://aws.amazon.com/)

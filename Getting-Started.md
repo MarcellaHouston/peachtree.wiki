@@ -6,6 +6,7 @@
 ## Libraries
 - [Flask](https://flask.palletsprojects.com/en/stable/)
 - [SQLite](https://sqlite.org/index.html)
+- [ChromaDB](https://docs.trychroma.com/docs/overview/getting-started)
 
 ## SDKs
 - N/A

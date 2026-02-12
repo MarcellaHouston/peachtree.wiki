@@ -25,14 +25,17 @@ _Here we will provide a list of LLMs we used to help create this project._
     > Firstname, Name, &name
 
 
-### Swift Standards
-- **All** Swift code must adhere to
+### SwiftUI Standards
 - The Observation package must be used instead of ObservableObject, @Published, @StateObject, @EnvironmentObject
 - Use @State with @Observable classes instead of @StateObject
 - Always mark @State as **private** to make dependencies clear
-
+- Use **let** for read-only values, use **var** + **.onChange() for reactive reads
 - Any use of **MainActor** must be justified, no indiscriminate use
 - No use of **ZStack** or **GeometryReader** should be used without justification. **HStack** and **VStack** should be sufficient.
+- Do not use runBlocking as a coroutine builder in production
+- Do not use GlobalScope in production
+- As a baseline, we will use the skill https://github.com/AvdLee/SwiftUI-Agent-Skill?utm_source=substack&utm_medium=email
+- Any further customization of this skill must be approved by all team members
 
 
 
@@ -51,23 +54,55 @@ _Here we will provide a list of LLMs we used to help create this project._
    > $ pycodestyle --show-source --show-pep8 **FILE.py**
 - More specifics into how pycodestyle works can be found at https://pycodestyle.pycqa.org/en/latest/intro.html
 #### pylint
-- 
+- To install __pylint__, run the following command
+   > $ pip install pylint
+- To use __pylint__, run a similarly structured command as:
+   > $ pylint **FILE.py**
+- To run pylint on multiple files, include the -j flag
+   > $ pylint -j NUM_FILES **FILE1.py** **FILE2.py** **FILE3.py** ...
+   >
+   > $ pylint -j 3 algs.py view.py login.py
+- To update or change the generated pylint configuration file, navigate to **pyproject.toml** and update the rules listed in that file.
+- More specific information related to pylint can be found at https://pylint.pycqa.org/en/stable/user_guide/usage/run.html
+
 #### pydocstyle
-- 
+- To install _pydocstyle_, run the following command
+   > $ pip install pydocstyle
+- To use _pydocstyle_, run a similarly structured command as:
+   > $ pydocstyle **FILE.py**
+
 #### Important Stylistic Requirements and Conventions
 - All imports should be on separate lines
 - Avoid unnecessary whitespace as seen in the following examples
     - Immediately inside any sort of parenthesis or brace
-    > **DO** add(list1[0], list2[1])
+    > **CORRECT** add(list1[0], list2[1])
     >
-    > **DON'T DO** add( list1[ 0 ], list2[ 1 ] )
+    > **INCORRECT** add( list1[ 0 ], list2[ 1 ] )
     - Between a trailing comma and a following close parenthesis
+    > **CORRECT** position = (0,)
+    >
+    > **INCORRECT** position = (0, )
 - Avoid trailing whitespace anywhere.
-    
-
+- All indentation besides continuation lines should be 4 spaces
+- Lines should be no longer than 80 characters unless there's a strong reason
+- Write docstrings for all functions, classes, and methods
+- When catching exceptions, mention specific exceptions instead of using a bare _except:_ clause
 
 ### SQLite Standards
 - **All** SQLite code must adhere to the linked style guide: https://www.sqlstyle.guide/
+- Table names should ideally be collective names, or if not, plural names
+    - Examples
+    > team, players
+- Never give a table the same name as one of its columns
+- All names must begin with a letter
+- Avoid camelCase names as they are difficult to scan quickly
+- All table names should relate to the data they're representing
+- Always use uppercase for keywords like **SELECT** and **FROM**
+- Include newlines before **AND** and **OR**, after semicolons to separate queries, after each keyword definition, after commas separating columns, and whenever you need to separate code into related sections
+- Joins should be indented and grouped with a newline
+- Tables must have at least one key
+- Specify the primary key right after the **CREATE TABLE** statement
+- Define constraints right under the column they correspond to
 
 ### Constraints for AI Agents
 - **All** prompts submitted to the AI and its response used in the development of this project must be put into the _Prompt History_ table below.
@@ -82,9 +117,11 @@ _Here we will provide a list of LLMs we used to help create this project._
 ### Functions & APIs
 - Each function should perform only one operation for simplicity.
 - Each function should be at most 40 lines of code, unless deemed absolutely necessary by both the coder and all reviewers.
-- There should be exactly one blank line between each function definition.
+- There should be exactly two blank lines between each function definition.
 - Surround binary operators (e.g., "=", "+", "-") with single spaces to improve code readability.
 - Any commented out or unnecessary code should be deleted before it is submitted to the finalized codebase.
+- Use pure functions whenever possible
+- Functions should not have any side effects
 
 ### File Structure
 - All non-test files should be in Pascal Case format or lowercase if just one word before the file suffix (.py, .swift)

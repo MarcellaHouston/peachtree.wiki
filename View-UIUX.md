@@ -40,37 +40,16 @@ We noticed that some participants scrolled past the AI goal guidance button with
 
 ### Additional Goal Guidance Access
 
-Another observation from testing was that some users expected a separate place where they could access goal guidance instead of only finding it inside the goal editing screen.
+Another observation from testing was that some users expected a separate place where they could access goal guidance instead of only finding it inside the goal editing screen. Several participants checked different tabs looking for a general AI guidance area. To address this, we added an additional screen that allows users to access goal guidance directly. Note that this update improved usability because users can access AI guidance from multiple places, the feature becomes easier to find, and the design better matches user expectations.
 
-Several participants checked different tabs looking for a general AI guidance area.
-
-To address this, we added an additional screen that allows users to access goal guidance directly.
-
-This update improves usability because:
-
-- users can access AI guidance from multiple places
-- the feature becomes easier to find
-- the design better matches user expectations
-
-<INSERT IMAGE HERE>
+<img width="844" height="556" alt="image" src="https://github.com/user-attachments/assets/01ad23b9-95ba-4245-9b26-204a39f609c7" />
 
 
 ### AI Suggestion Interaction
 
-During usability testing, several users struggled when trying to apply AI suggestions on the Weekly Recap screen.
+During usability testing, several users struggled when trying to apply AI suggestions on the Weekly Recap screen. Originally, only a small "+" icon inside the suggestion card could be clicked. Many participants tried clicking the entire suggestion card and did not realize that the smaller icon was the actual button. To fix this issue, we made the entire suggestion card clickable. Improvement due to users being able to interact with suggestions more naturally, the clickable area is larger and easier to use, and it reduces confusion when applying AI recommendations.
 
-Originally, only a small "+" icon inside the suggestion card could be clicked. Many participants tried clicking the entire suggestion card and did not realize that the smaller icon was the actual button.
-
-To fix this issue, we made the entire suggestion card clickable.
-
-This improvement helps because:
-
-- users can interact with suggestions more naturally
-- the clickable area is larger and easier to use
-- it reduces confusion when applying AI recommendations
-
-<INSERT IMAGE HERE>
-
+<img width="592" height="776" alt="image" src="https://github.com/user-attachments/assets/ad22b1e9-2ca0-47da-8ecb-143ffa7513e4" />
 
 
 ## Usability Testing

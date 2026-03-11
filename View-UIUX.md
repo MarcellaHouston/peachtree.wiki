@@ -1,161 +1,125 @@
 ## UI/UX Flow Map
 
-<img width="944" height="177" alt="Screenshot 2026-03-11 at 6 36 14 PM" src="https://github.com/user-attachments/assets/cea8cf57-825d-4dc0-af2a-5512993e0709" />
+<img width="944" height="177" alt="Screenshot 2026-03-11 at 6 36 14 PM" src="https://github.com/user-attachments/assets/cea8cf57-825d-4dc0-af2a-5512993e0709" />
 
-
-The diagram above shows the overall UI/UX Flow Map of our application. The goal of the UI design was to keep navigation simple so users can move between their daily tasks, goal editing, and weekly progress screens without confusion. Users mainly interact with the Today’s Tasks screen, where they can manage their goals and track progress. From there, they can edit goals, view insights, or get AI guidance to improve their goals.
+The diagram above shows the overall UI/UX Flow Map of our application. The goal of the UI design was to keep navigation simple so users can move between their daily tasks, goal editing, and weekly progress screens without confusion. Users mainly interact with the Today’s Tasks screen where they manage their goals and track progress. From there they can edit goals, view insights, or get AI guidance to improve their goals.
 
 **Figma Prototype: [here](https://www.figma.com/proto/n9e5gUshpEYAZ1AL3POYQq/Peach-Tree-UI-UX-Prototype?node-id=48-534&p=f&t=5HWBoETF1rx0FdZD-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=48%3A534)**
 
 **Github Repository: [here](https://github.com/MarcellaHouston/peachtree)**
 
-## UI/UX Design
 
-### Title / Landing Screen
+## UI/UX Design Changes From Usability Testing
 
-<INSERT IMAGE HERE>
-
-The landing screen introduces the PeachTree app and provides a clear starting point for users. The design keeps the layout simple so users immediately understand what the app is for and can start using it right away.
-
-The goal was to avoid overwhelming users with too much information on the first screen while still making the purpose of the app clear.
-
----
 
 ### Today’s Tasks Screen
 
-<INSERT IMAGE HERE>
+During usability testing, several users had trouble understanding how many tasks they had completed for the day. When participants were asked to check what tasks they had already done, some expected to see a clear numerical indicator showing their progress.
 
-The Today’s Tasks screen acts as the main dashboard of the app. Users can see all of their daily goals and track progress throughout the day.
+Because of this, we added a progress indicator to the bottom of the Today’s Tasks screen.
 
-Users can:
+This update allows users to:
 
-- View all goals scheduled for the day  
-- Mark tasks as completed  
-- Navigate to goal editing  
-- Access weekly insights  
-- Use AI goal suggestions  
+- quickly see how many tasks they have completed
+- understand how many tasks remain for the day
+- track their progress without needing to count tasks manually
 
-During usability testing, some users struggled to understand how many tasks they had completed during the day.
-
-To fix this issue, a progress bar and numerical indicator were added to the bottom of the screen so users can quickly see their daily progress.
-
----
-
-### Goal Creation
+This change makes the dashboard easier to understand at a glance.
 
 <INSERT IMAGE HERE>
 
-Users can create new goals manually or by using the speech-to-text feature.
 
-When creating a goal, users can:
+### AI Goal Guidance Confirmation
 
-- Enter the goal manually or using voice input  
-- Assign a category  
-- Set difficulty  
-- Save the goal to their daily task list  
+Another issue we observed during testing happened when users requested AI goal guidance. Some users successfully completed the task but were unsure whether their changes had actually been applied.
 
-Most users were able to complete the goal creation process easily during usability testing.
+To fix this problem, we added a confirmation overlay that appears after the AI guidance suggestions are accepted.
 
----
+This update helps by:
 
-### Goal Editing Screen
+- clearly confirming that the AI suggestions were applied
+- reducing confusion after completing the goal guidance step
+- giving users feedback that their changes were saved
 
 <INSERT IMAGE HERE>
 
-The goal editing screen allows users to modify existing goals.
 
-Users can:
+### AI Goal Guidance Button Visibility
 
-- Update goal details  
-- Change categories  
-- Pause or delete goals  
-- Access AI goal guidance  
+During usability testing, we noticed that some participants scrolled past the AI goal guidance button without realizing it was there. Because the button was located lower in the editing menu, it was easy to miss.
 
-One usability issue discovered during testing was that users sometimes missed the AI goal guidance button because it was located too far down in the menu.
+To make the feature easier to discover, we moved the AI goal guidance button closer to the top of the goal editing screen.
 
-To address this issue, the AI goal guidance button was moved closer to the top of the screen so users would notice it more easily.
+This change helps because:
 
----
-
-### AI Goal Guidance
+- users notice the feature faster
+- it reduces the chance of users skipping past the button
+- it makes the AI guidance feature easier to access
 
 <INSERT IMAGE HERE>
 
-The AI goal guidance feature helps users improve their goals by providing suggestions.
-
-Users can request suggestions from the AI and apply those suggestions directly to their goals.
-
-During usability testing, some users completed the guidance process but were unsure if the changes had actually been applied.
-
-To fix this problem, a confirmation overlay was added that clearly shows when the changes have been accepted.
-
----
 
 ### Additional Goal Guidance Access
 
-<INSERT IMAGE HERE>
+Another observation from testing was that some users expected a separate place where they could access goal guidance instead of only finding it inside the goal editing screen.
 
-Some users expected there to be a separate area where they could access AI guidance for their goals instead of only finding it inside the goal editing screen.
+Several participants checked different tabs looking for a general AI guidance area.
 
-Because of this, an additional screen was added to allow users to access goal guidance directly. This makes the feature easier to find and aligns better with user expectations.
+To address this, we added an additional screen that allows users to access goal guidance directly.
 
----
+This update improves usability because:
 
-### Weekly Recap Screen
-
-<INSERT IMAGE HERE>
-
-The Weekly Recap screen allows users to review their progress over the past week.
-
-Users can:
-
-- See how many goals they completed  
-- View streak progress  
-- Review AI suggestions  
-- Adjust their goals based on weekly performance  
-
-This screen was designed to help users reflect on their habits and make adjustments for the following week.
-
----
-
-### AI Suggestions Interaction Improvement
+- users can access AI guidance from multiple places
+- the feature becomes easier to find
+- the design better matches user expectations
 
 <INSERT IMAGE HERE>
 
-During usability testing, several users struggled when trying to apply AI suggestions.
 
-Originally, only a small "+" button inside the suggestion card was clickable. Many users tried clicking the entire suggestion card instead and did not realize the smaller button was the only interactive element.
+### AI Suggestion Interaction
 
-To improve usability, the entire suggestion card was made clickable so users can apply suggestions more easily.
+During usability testing, several users struggled when trying to apply AI suggestions on the Weekly Recap screen.
 
----
+Originally, only a small "+" icon inside the suggestion card could be clicked. Many participants tried clicking the entire suggestion card and did not realize that the smaller icon was the actual button.
+
+To fix this issue, we made the entire suggestion card clickable.
+
+This improvement helps because:
+
+- users can interact with suggestions more naturally
+- the clickable area is larger and easier to use
+- it reduces confusion when applying AI recommendations
+
+<INSERT IMAGE HERE>
+
+
 
 ## Usability Testing
 
 Usability tests were conducted with several participants to evaluate how easily users could complete common tasks in the app.
 
-The tests focused on tasks such as:
+Participants were asked to complete tasks such as:
 
-- Checking daily tasks  
-- Creating goals  
-- Using speech-to-text goal creation  
-- Editing goal categories  
-- Using AI goal guidance  
-- Updating goal progress  
-- Reviewing weekly insights  
+- checking their current tasks
+- creating goals
+- using speech to text goal creation
+- editing goal categories
+- using AI goal guidance
+- updating goal progress
+- reviewing weekly insights
 
-These tests helped identify areas where users struggled and guided several improvements to the interface.
+These tests helped us identify where users struggled and guided the design changes described above.
 
----
+
 
 ## Task Evaluation Metrics
 
 | Task | Description | Expected Metric |
 |-----|-------------|----------------|
 | Task 1 | Check current tasks for the day | 0 clicks |
-| Task 2 | Manually create a goal to go to the gym | < 35 seconds |
-| Task 3 | Create a goal using speech-to-text | 4 clicks |
-| Task 4 | Add the Health category to a goal | 4 clicks |
+| Task 2 | Manually create a goal to keep yourself going to the gym | < 35 seconds |
+| Task 3 | Create a goal using speech to text | 4 clicks |
+| Task 4 | Add the Health category to the goal | 4 clicks |
 | Task 5 | Get guidance on a goal | < 35 seconds |
 | Task 6 | Mark a goal as completed | 2 clicks |
 | Task 7 | Pause a goal | 4 clicks |
@@ -163,7 +127,7 @@ These tests helped identify areas where users struggled and guided several impro
 | Task 9 | Log daily progress | < 30 seconds |
 | Task 10 | Review weekly insights and adjust goals | < 20 seconds |
 
----
+
 
 ## Usability Test Results
 
@@ -182,9 +146,7 @@ These tests helped identify areas where users struggled and guided several impro
 
 Negative differences indicate that the task was completed faster or more efficiently than expected.
 
-These results showed that the core workflow of the app worked well, but some features such as AI guidance were harder for users to locate or interact with.
 
----
 
 ## Success Rate by Task
 
@@ -201,18 +163,16 @@ These results showed that the core workflow of the app worked well, but some fea
 | Task 9 | 100% |
 | Task 10 | 71.4% |
 
-Tasks with lower success rates helped identify parts of the interface that needed improvements.
 
----
 
 ## Summary of Findings
 
-Overall, usability testing showed that the main workflow of the app was easy for users to understand.
+Overall, usability testing showed that the main workflow of the Reach app was easy for users to understand. Most participants were able to complete the core tasks without major issues.
 
-However, testing also revealed a few usability issues:
+However, testing revealed a few areas where the interface could be improved:
 
-- Some features were difficult to locate  
-- Users expected clearer feedback after completing actions  
-- Certain interactive elements were not obvious  
+- some features were difficult for users to find
+- users expected clearer feedback after completing actions
+- certain clickable elements were not obvious
 
-The UI changes described above were implemented to address these issues and improve the overall usability of the PeachTree application.
+The UI changes described above were implemented to address these problems and make the interface more intuitive for new users.

@@ -26,8 +26,7 @@ This update allows users to:
 
 This change makes the dashboard easier to understand at a glance.
 
-<INSERT IMAGE HERE>
-
+<img width="225" height="429" alt="Screenshot 2026-03-11 at 7 19 18 PM" src="https://github.com/user-attachments/assets/f3a6e86c-03fd-4028-8b82-032e26909a8e" />
 
 ### AI Goal Guidance Confirmation
 

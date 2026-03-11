@@ -9,7 +9,7 @@ The diagram above shows the overall UI/UX Flow Map of our application. The goal 
 **Github Repository: [here](https://github.com/MarcellaHouston/peachtree)**
 
 
-## UI/UX Design Changes From Usability Testing
+## UI/UX Design:
 
 
 ### Today’s Tasks Screen
@@ -25,8 +25,7 @@ This update allows users to:
 - track their progress without needing to count tasks manually
 
 This change makes the dashboard easier to understand at a glance.
-
-<img width="225" height="429" alt="Screenshot 2026-03-11 at 7 19 18 PM" src="https://github.com/user-attachments/assets/f3a6e86c-03fd-4028-8b82-032e26909a8e" />
+<img width="209" height="429" alt="Screenshot 2026-03-11 at 7 20 25 PM" src="https://github.com/user-attachments/assets/dece8614-f549-478c-8d76-1adfcc9bfa82" />
 
 ### AI Goal Guidance Confirmation
 

@@ -26,7 +26,7 @@ This update allows users to quickly see how many tasks they have completed, unde
 
 Another issue we observed during testing happened when users requested AI goal guidance. Some users successfully completed the task but were unsure whether their changes had actually been applied.
 
-To fix this problem, we added a confirmation overlay that appears after the AI guidance suggestions are accepted. This update helped by clearly confirming that the AI suggestions were applied, reducing confusion after completing the goal guidance step, and giving users feedback that their changes were saved.
+To fix this problem, we added a confirmation overlay that appears after the AI guidance suggestions are accepted. This update helps by clearly confirming that the AI suggestions were applied, reducing confusion after completing the goal guidance step, and giving users feedback that their changes were saved.
 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ca83388e-2f8c-4a4a-b968-b20ed4efdd44" />
 
@@ -34,18 +34,9 @@ To fix this problem, we added a confirmation overlay that appears after the AI g
 
 ### AI Goal Guidance Button Visibility
 
-During usability testing, we noticed that some participants scrolled past the AI goal guidance button without realizing it was there. Because the button was located lower in the editing menu, it was easy to miss.
+We noticed that some participants scrolled past the AI goal guidance button without realizing it was there. Because the button was located lower in the editing menu, it was easy to miss. To make the feature easier to discover, we moved the AI goal guidance button closer to the top of the goal editing screen. Note that this update helps because the users notice the feature faster, it reduces the chance of users skipping past the button, and it makes the AI guidance feature easier to access.
 
-To make the feature easier to discover, we moved the AI goal guidance button closer to the top of the goal editing screen.
-
-This change helps because:
-
-- users notice the feature faster
-- it reduces the chance of users skipping past the button
-- it makes the AI guidance feature easier to access
-
-<INSERT IMAGE HERE>
-
+<img width="558" height="768" alt="image" src="https://github.com/user-attachments/assets/feb72211-ac2b-4298-842f-5b775c43366f" />
 
 ### Additional Goal Guidance Access
 

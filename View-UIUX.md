@@ -26,15 +26,9 @@ This update allows users to quickly see how many tasks they have completed, unde
 
 Another issue we observed during testing happened when users requested AI goal guidance. Some users successfully completed the task but were unsure whether their changes had actually been applied.
 
-To fix this problem, we added a confirmation overlay that appears after the AI guidance suggestions are accepted.
+To fix this problem, we added a confirmation overlay that appears after the AI guidance suggestions are accepted. This update helped by clearly confirming that the AI suggestions were applied, reducing confusion after completing the goal guidance step, and giving users feedback that their changes were saved.
 
-This update helps by:
-
-- clearly confirming that the AI suggestions were applied
-- reducing confusion after completing the goal guidance step
-- giving users feedback that their changes were saved
-
-<INSERT IMAGE HERE>
+<img width="1230" height="542" alt="image" src="https://github.com/user-attachments/assets/b1997a0f-4333-45ad-b430-2d79f60fedc7" />
 
 
 ### AI Goal Guidance Button Visibility

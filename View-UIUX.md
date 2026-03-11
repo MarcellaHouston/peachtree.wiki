@@ -11,7 +11,6 @@
 
 The diagram above shows the overall UI/UX Flow Map of our application. The goal of the UI design was to keep navigation simple so users can move between their daily tasks, goal editing, and weekly progress screens without confusion. Users mainly interact with the Today’s Tasks screen, where they can manage their goals and track progress. From there, they can edit goals, view insights, or get AI guidance to improve their goals.
 
----
 
 ## UI/UX Design
 

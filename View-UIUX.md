@@ -1,6 +1,6 @@
 # View UI UX
 
-# UI/UX Flow Map
+## UI/UX Flow Map
 
 **Figma Prototype: [here](https://www.figma.com/proto/n9e5gUshpEYAZ1AL3POYQq/Peach-Tree-UI-UX-Prototype?node-id=48-534&p=f&t=5HWBoETF1rx0FdZD-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=48%3A534)**
 

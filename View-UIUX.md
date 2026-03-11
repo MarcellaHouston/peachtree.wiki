@@ -1,5 +1,3 @@
-# View UI UX
-
 ## UI/UX Flow Map
 
 <img width="944" height="177" alt="Screenshot 2026-03-11 at 6 36 14 PM" src="https://github.com/user-attachments/assets/cea8cf57-825d-4dc0-af2a-5512993e0709" />

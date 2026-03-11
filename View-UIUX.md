@@ -14,9 +14,9 @@ The diagram above shows the overall UI/UX Flow Map of our application. The goal 
 
 ### Today’s Tasks Screen
 
-During usability testing, several users had trouble understanding how many tasks they had completed for the day. When participants were asked to check what tasks they had already done, some expected to see a clear numerical indicator showing their progress.
+During usability testing, several users had trouble understanding how many tasks they had completed for the day. When participants were asked to check what tasks they had already done, some expected to see a clear numerical indicator showing their progress. Because of this, we added a progress indicator to the bottom of the Today’s Tasks screen. 
 
-Because of this, we added a progress indicator to the bottom of the Today’s Tasks screen. This update allows users to quickly see how many tasks they have completed, understand how many tasks remain for the day, and track their progress without needing to count tasks manually.
+This update allows users to quickly see how many tasks they have completed, understand how many tasks remain for the day, and track their progress without needing to count tasks manually.
 
 <img width="209" height="429" alt="Screenshot 2026-03-11 at 7 20 25 PM" src="https://github.com/user-attachments/assets/dece8614-f549-478c-8d76-1adfcc9bfa82" />
 

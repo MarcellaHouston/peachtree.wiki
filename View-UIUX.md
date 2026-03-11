@@ -34,20 +34,26 @@ To fix this problem, we added a confirmation overlay that appears after the AI g
 
 ### AI Goal Guidance Button Visibility
 
-We noticed that some participants scrolled past the AI goal guidance button without realizing it was there. Because the button was located lower in the editing menu, it was easy to miss. To make the feature easier to discover, we moved the AI goal guidance button closer to the top of the goal editing screen. Note that this update helps because the users notice the feature faster, it reduces the chance of users skipping past the button, and it makes the AI guidance feature easier to access.
+We noticed that some participants scrolled past the AI goal guidance button without realizing it was there. Because the button was located lower in the editing menu, it was easy to miss. To make the feature easier to discover, we moved the AI goal guidance button closer to the top of the goal editing screen. 
+
+Note that this update helps because the users notice the feature faster, it reduces the chance of users skipping past the button, and it makes the AI guidance feature easier to access.
 
 <img width="558" height="768" alt="image" src="https://github.com/user-attachments/assets/feb72211-ac2b-4298-842f-5b775c43366f" />
 
 ### Additional Goal Guidance Access
 
-Another observation from testing was that some users expected a separate place where they could access goal guidance instead of only finding it inside the goal editing screen. Several participants checked different tabs looking for a general AI guidance area. To address this, we added an additional screen that allows users to access goal guidance directly. Note that this update improved usability because users can access AI guidance from multiple places, the feature becomes easier to find, and the design better matches user expectations.
+Another observation from testing was that some users expected a separate place where they could access goal guidance instead of only finding it inside the goal editing screen. Several participants checked different tabs looking for a general AI guidance area. To address this, we added an additional screen that allows users to access goal guidance directly. 
+
+Note that this update improved usability because users can access AI guidance from multiple places, the feature becomes easier to find, and the design better matches user expectations.
 
 <img width="844" height="556" alt="image" src="https://github.com/user-attachments/assets/01ad23b9-95ba-4245-9b26-204a39f609c7" />
 
 
 ### AI Suggestion Interaction
 
-During usability testing, several users struggled when trying to apply AI suggestions on the Weekly Recap screen. Originally, only a small "+" icon inside the suggestion card could be clicked. Many participants tried clicking the entire suggestion card and did not realize that the smaller icon was the actual button. To fix this issue, we made the entire suggestion card clickable. Improvement due to users being able to interact with suggestions more naturally, the clickable area is larger and easier to use, and it reduces confusion when applying AI recommendations.
+During usability testing, several users struggled when trying to apply AI suggestions on the Weekly Recap screen. Originally, only a small "+" icon inside the suggestion card could be clicked. Many participants tried clicking the entire suggestion card and did not realize that the smaller icon was the actual button. To fix this issue, we made the entire suggestion card clickable. 
+
+Improvement due to users being able to interact with suggestions more naturally, the clickable area is larger and easier to use, and it reduces confusion when applying AI recommendations.
 
 <img width="592" height="776" alt="image" src="https://github.com/user-attachments/assets/ad22b1e9-2ca0-47da-8ecb-143ffa7513e4" />
 

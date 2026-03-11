@@ -28,7 +28,7 @@ Another issue we observed during testing happened when users requested AI goal g
 
 To fix this problem, we added a confirmation overlay that appears after the AI guidance suggestions are accepted. This update helped by clearly confirming that the AI suggestions were applied, reducing confusion after completing the goal guidance step, and giving users feedback that their changes were saved.
 
-<img width="1310" height="582" alt="image" src="https://github.com/user-attachments/assets/ca83388e-2f8c-4a4a-b968-b20ed4efdd44" />
+<img width="700" height="582" alt="image" src="https://github.com/user-attachments/assets/ca83388e-2f8c-4a4a-b968-b20ed4efdd44" />
 
 
 

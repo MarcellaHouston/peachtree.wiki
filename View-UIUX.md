@@ -52,7 +52,7 @@ During usability testing, several users struggled when trying to apply AI sugges
 
 Improvement due to users being able to interact with suggestions more naturally, the clickable area is larger and easier to use, and it reduces confusion when applying AI recommendations.
 
-<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/ad22b1e9-2ca0-47da-8ecb-143ffa7513e4" />
+<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/ad22b1e9-2ca0-47da-8ecb-143ffa7513e4" />
 
 
 # Usability Testing:

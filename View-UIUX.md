@@ -1,4 +1,4 @@
-## UI/UX Flow Map
+# UI/UX Flow Map
 
 <img width="944" height="177" alt="Screenshot 2026-03-11 at 6 36 14 PM" src="https://github.com/user-attachments/assets/cea8cf57-825d-4dc0-af2a-5512993e0709" />
 
@@ -9,7 +9,7 @@ The diagram above shows the overall UI/UX Flow Map of our application. The goal 
 **Github Repository: [here](https://github.com/MarcellaHouston/peachtree)**
 
 
-## UI/UX Design Updates:
+# UI/UX Design Updates:
 
 
 ### Today’s Tasks Screen
@@ -58,7 +58,7 @@ Improvement due to users being able to interact with suggestions more naturally,
 <img width="592" height="776" alt="image" src="https://github.com/user-attachments/assets/ad22b1e9-2ca0-47da-8ecb-143ffa7513e4" />
 
 
-## Usability Testing
+# Usability Testing
 
 Usability tests were conducted with several participants to evaluate how easily users could complete common tasks in the app.
 
@@ -140,7 +140,6 @@ The table below summarizes the participants involved in the usability testing se
 Negative differences indicate that the task was completed faster or more efficiently than expected.
 
 
-
 ## Success Rate by Task
 
 | Task | Success Rate |
@@ -155,7 +154,6 @@ Negative differences indicate that the task was completed faster or more efficie
 | Task 8 | 71.4% |
 | Task 9 | 100% |
 | Task 10 | 71.4% |
-
 
 
 ## Summary of Findings

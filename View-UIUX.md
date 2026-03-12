@@ -43,7 +43,7 @@ Another observation from testing was that some users expected a separate place w
 
 Note that this update improved usability because users can access AI guidance from multiple places, the feature becomes easier to find, and the design better matches user expectations.
 
-<img width="844" height="556" alt="image" src="https://github.com/user-attachments/assets/01ad23b9-95ba-4245-9b26-204a39f609c7" />
+<img alt="image" src="https://github.com/user-attachments/assets/01ad23b9-95ba-4245-9b26-204a39f609c7" />
 
 
 ### AI Suggestion Interaction

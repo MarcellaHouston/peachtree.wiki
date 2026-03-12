@@ -109,6 +109,17 @@ The table below summarizes the participants involved in the usability testing se
 | Task 9 | Now that you’re about to go to bed, let the app know what progress you made today. | < 30 seconds |
 | Task 10 | Check out the progress you made towards your goals last week and adjust your goals slightly based on those insights. | < 20 seconds |
 
+## Numerical Results
+
+| Participant's uniqname | Participant's name | Task 1 (clicks) | Task 2 (secs) | Task 3 (clicks) | Task 4 (clicks) | Task 5 (secs) | Task 6 (clicks) | Task 7 (clicks) | Task 8 (clicks) | Task 9 (secs) | Task 10 (secs) |
+|------------------------|-------------------|-----------------|---------------|-----------------|-----------------|---------------|-----------------|-----------------|-----------------|---------------|----------------|
+| jawadals | Alsahlani, Jawad F | 0 | 30 | 9 | 3 | 23 | 2 | 4 | 3 | 12 | 27 |
+| judav | Ju, David Euichan | 0 | 23 | 3 | 3 | 30 | 2 | 4 | 3 | 31 | 27 |
+| sgen | Gen, Shota | 30 | 40 | 6 | 5 | 42 | 3 | N/A | N/A | 45 | 60 |
+| anuragkr | Krosuru, Anurag | 0 | 11 | 10 | 2 | 7 | 3 | 10 | 4 | 4 | 9 |
+| bonhuynh | Huynh, Bonnie Duyen | 0 | 28 | 3 | 3 | 60 | 2 | 3 | 3 | 10 | 14 |
+| dyst | Dong, Yanshengtian "Shawn" | 0 | 49 | 5 | 7 | N/A | 1 | N/A | N/A | 9 | N/A |
+| savyyy | Brown, Savannah Lee | 0 | 25 | 3 | 3 | N/A | 2 | 3 | 3 | 20 | N/A |
 
 
 ## Usability Test Results

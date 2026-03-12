@@ -16,7 +16,7 @@ During usability testing, several users had trouble understanding how many tasks
 
 This update allows users to quickly see how many tasks they have completed, understand how many tasks remain for the day, and track their progress without needing to count tasks manually.
 
-<img width="209" height="429"alt="Screenshot 2026-03-11 at 7 20 25 PM" src="https://github.com/user-attachments/assets/dece8614-f549-478c-8d76-1adfcc9bfa82" />
+<img width="209" height="429" alt="Screenshot 2026-03-11 at 7 20 25 PM" src="https://github.com/user-attachments/assets/dece8614-f549-478c-8d76-1adfcc9bfa82" />
 
 
 

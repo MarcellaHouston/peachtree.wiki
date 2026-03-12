@@ -35,7 +35,7 @@ We noticed that some participants scrolled past the AI goal guidance button with
 
 Note that this update helps because the users notice the feature faster, it reduces the chance of users skipping past the button, and it makes the AI guidance feature easier to access.
 
-<img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/feb72211-ac2b-4298-842f-5b775c43366f" />
+<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/feb72211-ac2b-4298-842f-5b775c43366f" />
 
 ### Additional Goal Guidance Access
 
@@ -52,7 +52,7 @@ During usability testing, several users struggled when trying to apply AI sugges
 
 Improvement due to users being able to interact with suggestions more naturally, the clickable area is larger and easier to use, and it reduces confusion when applying AI recommendations.
 
-<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/ad22b1e9-2ca0-47da-8ecb-143ffa7513e4" />
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/ad22b1e9-2ca0-47da-8ecb-143ffa7513e4" />
 
 
 # Usability Testing:

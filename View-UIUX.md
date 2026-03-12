@@ -94,7 +94,7 @@ The table below summarizes the participants involved in the usability testing se
 | Aderola Owadugue | Ismael Medina | savyyy | Brown, Savannah Lee | kiwifruit | Interviewed | [Link](https://youtu.be/zGTPfFrIbEc) | 3/9 4:00 PM |
 
 
-## Task Evaluation Metrics
+## Participant Task Evaluation Metrics
 
 | Task | Description | Expected Metric |
 |-----|-------------|----------------|

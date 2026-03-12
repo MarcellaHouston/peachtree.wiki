@@ -16,7 +16,7 @@ During usability testing, several users had trouble understanding how many tasks
 
 This update allows users to quickly see how many tasks they have completed, understand how many tasks remain for the day, and track their progress without needing to count tasks manually.
 
-<img alt="Screenshot 2026-03-11 at 7 20 25 PM" src="https://github.com/user-attachments/assets/dece8614-f549-478c-8d76-1adfcc9bfa82" />
+<img width="209" height="429"alt="Screenshot 2026-03-11 at 7 20 25 PM" src="https://github.com/user-attachments/assets/dece8614-f549-478c-8d76-1adfcc9bfa82" />
 
 
 
@@ -26,7 +26,7 @@ Another issue we observed during testing happened when users requested AI goal g
 
 This update helps by clearly confirming that the AI suggestions were applied, reducing confusion from users after completing the goal guidance step, and giving users feedback that their changes were saved.
 
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ca83388e-2f8c-4a4a-b968-b20ed4efdd44" />
+<img alt="image" src="https://github.com/user-attachments/assets/ca83388e-2f8c-4a4a-b968-b20ed4efdd44" />
 
 
 ### AI Goal Guidance Button Visibility

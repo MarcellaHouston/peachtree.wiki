@@ -35,7 +35,7 @@ We noticed that some participants scrolled past the AI goal guidance button with
 
 Note that this update helps because the users notice the feature faster, it reduces the chance of users skipping past the button, and it makes the AI guidance feature easier to access.
 
-<img width="279" height="384" alt="image" src="https://github.com/user-attachments/assets/feb72211-ac2b-4298-842f-5b775c43366f" />
+<img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/feb72211-ac2b-4298-842f-5b775c43366f" />
 
 ### Additional Goal Guidance Access
 

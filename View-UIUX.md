@@ -2,8 +2,6 @@
 
 <img width="944" height="177" alt="Screenshot 2026-03-11 at 6 36 14 PM" src="https://github.com/user-attachments/assets/cea8cf57-825d-4dc0-af2a-5512993e0709" />
 
-The diagram above shows the overall UI/UX Flow Map of our application. The goal of the UI design was to keep navigation simple so users can move between their daily tasks, goal editing, and weekly progress screens without confusion. Users mainly interact with the Today’s Tasks screen where they manage their goals and track progress. From there they can edit goals, view insights, or get AI guidance to improve their goals.
-
 **Figma Prototype: [here](https://www.figma.com/proto/n9e5gUshpEYAZ1AL3POYQq/Peach-Tree-UI-UX-Prototype?node-id=48-534&p=f&t=5HWBoETF1rx0FdZD-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=48%3A534)**
 
 **Github Repository: [here](https://github.com/MarcellaHouston/peachtree)**
@@ -14,7 +12,7 @@ The diagram above shows the overall UI/UX Flow Map of our application. The goal 
 
 ### Today’s Tasks Screen
 
-During usability testing, several users had trouble understanding how many tasks they had completed for the day. When participants were asked to check what tasks they had already done, some expected to see a clear numerical indicator showing their progress. Because of this, we added a progress indicator to the bottom of the Today’s Tasks screen. 
+During usability testing, several users had trouble understanding how many tasks they had completed for the day. When participants were asked to check what tasks they had already done, some expected to see a clear number indicator showing their progress. Because of this, we added a progress indicator to the bottom of the Today’s Tasks screen. 
 
 This update allows users to quickly see how many tasks they have completed, understand how many tasks remain for the day, and track their progress without needing to count tasks manually.
 
@@ -24,12 +22,11 @@ This update allows users to quickly see how many tasks they have completed, unde
 
 ### AI Goal Guidance Confirmation
 
-Another issue we observed during testing happened when users requested AI goal guidance. Some users successfully completed the task but were unsure whether their changes had actually been applied.
+Another issue we observed during testing happened when users requested AI goal guidance. Some users successfully completed the task but were unsure whether their changes had actually been applied. To fix this problem, we added a confirmation overlay that appears after the AI guidance suggestions are accepted. 
 
-To fix this problem, we added a confirmation overlay that appears after the AI guidance suggestions are accepted. This update helps by clearly confirming that the AI suggestions were applied, reducing confusion after completing the goal guidance step, and giving users feedback that their changes were saved.
+This update helps by clearly confirming that the AI suggestions were applied, reducing confusion from users after completing the goal guidance step, and giving users feedback that their changes were saved.
 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ca83388e-2f8c-4a4a-b968-b20ed4efdd44" />
-
 
 
 ### AI Goal Guidance Button Visibility
@@ -77,7 +74,7 @@ These tests helped us identify where users struggled and guided the design chang
 
 ## Usability Test Participants
 
-To evaluate the UI and overall user experience of the Reach app, we conducted several usability interviews with participants from different teams. Each interview involved guiding the participant through a set of tasks in the prototype while observing how they interacted with the interface.
+To evaluate the UI and overall user experience of the Reach app, we conducted several usability interviews with participants from different teams. Each interview involved asking the user to perform a set of tasks in the prototype while observing how they interacted with the interface.
 
 These sessions helped us identify areas where users struggled, where navigation was confusing, and where improvements were needed. Each test was recorded so we could review user behavior and measure how efficiently participants completed the tasks.
 

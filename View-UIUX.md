@@ -16,7 +16,7 @@ During usability testing, several users had trouble understanding how many tasks
 
 This update allows users to quickly see how many tasks they have completed, understand how many tasks remain for the day, and track their progress without needing to count tasks manually.
 
-<img width="209" height="429" alt="Screenshot 2026-03-11 at 7 20 25 PM" src="https://github.com/user-attachments/assets/dece8614-f549-478c-8d76-1adfcc9bfa82" />
+<img alt="Screenshot 2026-03-11 at 7 20 25 PM" src="https://github.com/user-attachments/assets/dece8614-f549-478c-8d76-1adfcc9bfa82" />
 
 
 
@@ -43,7 +43,7 @@ Another observation from testing was that some users expected a separate place w
 
 Note that this update improved usability because users can access AI guidance from multiple places, the feature becomes easier to find, and the design better matches user expectations.
 
-<img alt="image" src="https://github.com/user-attachments/assets/01ad23b9-95ba-4245-9b26-204a39f609c7" />
+<img width="844" height="556" alt="image" src="https://github.com/user-attachments/assets/01ad23b9-95ba-4245-9b26-204a39f609c7" />
 
 
 ### AI Suggestion Interaction

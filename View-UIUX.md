@@ -9,7 +9,7 @@ The diagram above shows the overall UI/UX Flow Map of our application. The goal 
 **Github Repository: [here](https://github.com/MarcellaHouston/peachtree)**
 
 
-## UI/UX Design:
+## UI/UX Design Updates:
 
 
 ### Today’s Tasks Screen

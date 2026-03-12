@@ -80,16 +80,16 @@ These tests helped us identify where users struggled and guided the design chang
 
 | Task | Description | Expected Metric |
 |-----|-------------|----------------|
-| Task 1 | Check current tasks for the day | 0 clicks |
-| Task 2 | Manually create a goal to keep yourself going to the gym | < 35 seconds |
-| Task 3 | Create a goal using speech to text | 4 clicks |
-| Task 4 | Add the Health category to the goal | 4 clicks |
-| Task 5 | Get guidance on a goal | < 35 seconds |
-| Task 6 | Mark a goal as completed | 2 clicks |
-| Task 7 | Pause a goal | 4 clicks |
-| Task 8 | Delete a goal | 4 clicks |
-| Task 9 | Log daily progress | < 30 seconds |
-| Task 10 | Review weekly insights and adjust goals | < 20 seconds |
+| Task 1 | First, check what current tasks you’ve done so far today. | 0 clicks |
+| Task 2 | Manually create a goal to keep yourself going to the gym. | < 35 seconds |
+| Task 3 | Using the STT feature, create a goal to construct a keto-friendly meal schedule for the day. | 4 clicks |
+| Task 4 | Manually add the “Health” category to the keto-friendly meal goal. | 4 clicks |
+| Task 5 | Try to get some guidance on the gym goal we recently created. | < 35 seconds |
+| Task 6 | Mark that you’ve gone to the gym today. | 2 clicks |
+| Task 7 | Pause the tracking of your goal about journaling. | 4 clicks |
+| Task 8 | Delete your goal of brushing your teeth. | 4 clicks |
+| Task 9 | Now that you’re about to go to bed, let the app know what progress you made today. | < 30 seconds |
+| Task 10 | Check out the progress you made towards your goals last week and adjust your goals slightly based on those insights. | < 20 seconds |
 
 
 

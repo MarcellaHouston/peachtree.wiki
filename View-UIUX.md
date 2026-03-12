@@ -75,6 +75,24 @@ Participants were asked to complete tasks such as:
 These tests helped us identify where users struggled and guided the design changes described above.
 
 
+## Usability Test Participants
+
+To evaluate the UI and overall user experience of the Reach app, we conducted several usability interviews with participants from different teams. Each interview involved guiding the participant through a set of tasks in the prototype while observing how they interacted with the interface.
+
+These sessions helped us identify areas where users struggled, where navigation was confusing, and where improvements were needed. Each test was recorded so we could review user behavior and measure how efficiently participants completed the tasks.
+
+The table below summarizes the participants involved in the usability testing sessions.
+
+| Tester Name | Recorder Name | Participant's uniqname | Participant's name | Participant's team | Status | Link | Time |
+|--------------|---------------|------------------------|--------------------|-------------------|--------|------|------|
+| Marcella Houston | Shahd Alghurbani | jawadals | Alsahlani, Jawad F | cherrypie | Interviewed | [Link](https://youtu.be/5xXpmZtca20) | 2/27 3:30 PM |
+| Aderola Owadugue | Marcella Houston | judav | Ju, David Euichan | cherrypie | Interviewed | [Link](https://youtu.be/utOCekIi2qQ) | 3/10 3:30 PM |
+| Marcella Houston | Shahd Alghurbani | sgen | Gen, Shota | cherrypie | Interviewed | [Link](https://youtu.be/1Z9ld41nyS8?si=GbnHMQHuBtCs0mdj) | 2/24 4:30 PM |
+| Ismael Medina | Aderola Owadugue | anuragkr | Krosuru, Anurag | kiwifruit | Interviewed | [Link](https://youtu.be/64AaarpLqhw) | 3/10 5:00 PM |
+| Marcella Houston | Shahd Alghurbani | bonhuynh | Huynh, Bonnie Duyen | kiwifruit | Interviewed | [Link](https://youtu.be/S6dRbS9CtwQ) | 3/10 1:00 PM |
+| Shahd Alghurbani | Marcella Houston | dyst | Dong, Yanshengtian "Shawn" | kiwifruit | Interviewed | [Link](https://youtu.be/q-Jt1jXurMM) | 2/26 4:30 PM |
+| Aderola Owadugue | Ismael Medina | savyyy | Brown, Savannah Lee | kiwifruit | Interviewed | [Link](https://youtu.be/zGTPfFrIbEc) | 3/9 4:00 PM |
+
 
 ## Task Evaluation Metrics
 

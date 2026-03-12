@@ -26,7 +26,7 @@ Another issue we observed during testing happened when users requested AI goal g
 
 This update helps by clearly confirming that the AI suggestions were applied, reducing confusion from users after completing the goal guidance step, and giving users feedback that their changes were saved.
 
-<img width= "50%" height = "50%" alt="image" src="https://github.com/user-attachments/assets/ca83388e-2f8c-4a4a-b968-b20ed4efdd44" />
+<img width= "60%" height = "60%" alt="image" src="https://github.com/user-attachments/assets/ca83388e-2f8c-4a4a-b968-b20ed4efdd44" />
 
 
 ### AI Goal Guidance Button Visibility

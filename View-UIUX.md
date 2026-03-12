@@ -1,4 +1,4 @@
-# UI/UX Flow Map
+# UI/UX Flow Map:
 
 <img width="944" height="177" alt="Screenshot 2026-03-11 at 6 36 14 PM" src="https://github.com/user-attachments/assets/cea8cf57-825d-4dc0-af2a-5512993e0709" />
 
@@ -58,7 +58,7 @@ Improvement due to users being able to interact with suggestions more naturally,
 <img width="592" height="776" alt="image" src="https://github.com/user-attachments/assets/ad22b1e9-2ca0-47da-8ecb-143ffa7513e4" />
 
 
-# Usability Testing
+# Usability Testing:
 
 Usability tests were conducted with several participants to evaluate how easily users could complete common tasks in the app.
 

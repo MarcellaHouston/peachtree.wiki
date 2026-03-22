@@ -85,10 +85,10 @@ The table below summarizes the participants involved in the usability testing se
 | Marcella Houston | Shahd Alghurbani | jawadals | Alsahlani, Jawad F | cherrypie | Interviewed | [Link](https://youtu.be/5xXpmZtca20) | 2/27 3:30 PM |
 | Aderola Owadugue | Marcella Houston | judav | Ju, David Euichan | cherrypie | Interviewed | [Link](https://youtu.be/utOCekIi2qQ) | 3/10 3:30 PM |
 | Marcella Houston | Shahd Alghurbani | sgen | Gen, Shota | cherrypie | Interviewed | [Link](https://youtu.be/1Z9ld41nyS8?si=GbnHMQHuBtCs0mdj) | 2/24 4:30 PM |
-| Ismael Medina | Aderola Owadugue | anuragkr | Krosuru, Anurag | kiwifruit | Interviewed | [Link](https://youtu.be/64AaarpLqhw) | 3/10 5:00 PM |
+| Ismael Medina | Aderola Owadugue | anuragkr | Krosuru, Anurag | kiwifruit | Interviewed | [Link](https://youtu.be/TQ9T7u3jV_A) | 3/10 5:00 PM |
 | Marcella Houston | Shahd Alghurbani | bonhuynh | Huynh, Bonnie Duyen | kiwifruit | Interviewed | [Link](https://youtu.be/S6dRbS9CtwQ) | 3/10 1:00 PM |
 | Shahd Alghurbani | Marcella Houston | dyst | Dong, Yanshengtian "Shawn" | kiwifruit | Interviewed | [Link](https://youtu.be/q-Jt1jXurMM) | 2/26 4:30 PM |
-| Aderola Owadugue | Ismael Medina | savyyy | Brown, Savannah Lee | kiwifruit | Interviewed | [Link](https://youtu.be/zGTPfFrIbEc) | 3/9 4:00 PM |
+| Aderola Owadugue | Ismael Medina | savyyy | Brown, Savannah Lee | kiwifruit | Interviewed | [Link](https://youtu.be/Cbe3IKUHfjc) | 3/9 4:00 PM |
 
 
 ## Participant Task Evaluation Metrics

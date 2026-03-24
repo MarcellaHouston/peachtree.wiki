@@ -102,6 +102,11 @@ Endpoint: \[Post\] BACKEND/goals/snooze
 No response body. Refer to status code for success status.
 
 ---
+# LLM API
+## End of Day Summary
+
+
+---
 # Voice Handler API
 ## Request voice input
 

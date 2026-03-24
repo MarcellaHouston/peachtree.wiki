@@ -111,7 +111,7 @@ Endpoint: \[Post\] BACKEND/eod_summary
 
 | Key     | Type   | Required | Description                                                                     |
 | ------- | ------ | -------- | ------------------------------------------------------------------------------- |
-| user_id | int | yes      | Which user's end of day summary are we creating. |
+| user_id | int | yes      | Which user's end of day summary we are creating. |
 | transcription   | string  | yes      | The English transcription we are summarizing.                          |
 
 **Response body**

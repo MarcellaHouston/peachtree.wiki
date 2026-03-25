@@ -102,56 +102,48 @@ Endpoint: \[Post\] BACKEND/goals/snooze
 No response body. Refer to status code for success status.
 
 ---
-# LLM API
+# Voice Handler API
 ## End of Day Summary
 
-Endpoint: \[Post\] BACKEND/eod_summary
+Endpoint: \[Post\] BACKEND/stt/eod_summary
+
+**Request header**
+| Key     | Type   | Required | Description                                                                     |
+| ------- | ------ | -------- | ------------------------------------------------------------------------------- |
+| User-ID | string | yes      | Which user's end of day summary we are creating. |
+| File-Type   | string  | yes      | The type of the audio file (should be .m4a)                          |
+
 
 **Request body**
 
 | Key     | Type   | Required | Description                                                                     |
 | ------- | ------ | -------- | ------------------------------------------------------------------------------- |
-| user_id | int | yes      | Which user's end of day summary we are creating. |
-| transcription   | string  | yes      | The English transcription we are summarizing.                          |
+| N/A (raw file data just attached to the body)| bytes (raw binary) | yes      | The raw stream of binary data of the audio file |
+
 
 **Response body**
 
 | Key      | Type   | Description                                 |
 | -------- | ------ | ------------------------------------------- |
-| summary | string | The English summary of the transcription. |
+| summary | string | The English summary of the transcription produced by the LLM. |
+| transcription | string | The transcription from AWS Transcribe. |
 
 
 ---
-# Voice Handler API
-## Request voice input
+## Save conversation
 
-Endpoint: \[Post\] BACKEND/stt
-
-**Request body**
-
-No request body.
-
-**Response body**
-
-| Key      | Type   | Description                                 |
-| -------- | ------ | ------------------------------------------- |
-| endpoint | string | Handler endpoint to initiate next API call. |
-
-## Initialize voice input handshake and stream
-
-Endpoint: \[Post\] HANDLER/init
+Endpoint: \[Post\] BACKEND/stt/save_convo
 
 **Request body**
 
-| Key     | Type   | Required | Description                                                                     |
-| ------- | ------ | -------- | ------------------------------------------------------------------------------- |
-| purpose | string | yes      | Which voice input purpose is being requested. Must be one of: "creation", "log" |
-| audio   | media  | yes      | MP3 file for transcription                                                      |
-
+| Key   | Type | Required | Description               |
+| ----- | ---- | -------- | ------------------------- |
+| user_id    | string  | yes      | ID of user for which we're saving this conversation for.     |
+| transcription | string  | yes     | Transcription of user's eod_summary. |
 
 **Response body**
 
-No response body. Refer to status code for success status. Batch transcribe vs streaming transcribe tbd.
+No response body. Should return status code 200 on success.
 
 ---
 # Third Party APIs

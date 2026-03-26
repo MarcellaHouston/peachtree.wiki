@@ -6,7 +6,7 @@
 - **ANY** and **ALL** changes to this rule file must be approved by all team members before being implemented.
 
 ### List of Used LLMS
-_Here we will provide a list of LLMs we used to help create this project._
+Google Gemini
 
 ### General Principles
 - Code should focus on _clarity_ and _readability_ rather than elegance and efficiency.
@@ -18,11 +18,6 @@ _Here we will provide a list of LLMs we used to help create this project._
     > numReps = 10
     - Bad:
     > nR = 10
-- Names of variables must either be in Camel Case format, or if they're just one word, start with either a lowercase letter or an underscore.
-    - Good:
-    > firstName, name, _name
-    - Bad:
-    > Firstname, Name, &name
 
 
 ### SwiftUI Standards
@@ -117,17 +112,12 @@ _Here we will provide a list of LLMs we used to help create this project._
 ### Functions & APIs
 - Each function should perform only one operation for simplicity.
 - Each function should be at most 40 lines of code, unless deemed absolutely necessary by both the coder and all reviewers.
-- There should be exactly two blank lines between each function definition.
-- Surround binary operators (e.g., "=", "+", "-") with single spaces to improve code readability.
-- Any commented out or unnecessary code should be deleted before it is submitted to the finalized codebase.
+- There should be at least one blank line between each function definition.
 - Use pure functions whenever possible
 - Functions should not have any side effects
 
 ### File Structure
-- All non-test files should be in Pascal Case format or lowercase if just one word before the file suffix (.py, .swift)
-    - Examples
-    > AuthenticateUser.swift, HashAlg.py, algorithms.py
-- All test files should be in Snake Case format, and begin with the word _test_
+- All test files should contain "test" in their name
     - Example
     > test_login.py
 - All filenames should be indicative of their function and must contain a brief commented summary of the operations contained in the files.

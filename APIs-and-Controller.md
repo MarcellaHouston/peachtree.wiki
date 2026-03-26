@@ -8,8 +8,6 @@ Header:
 
 Request and response bodies will all be a string in JSON format.
 
-Note that we have two hosts: BACKEND, the backend Flask app, and HANDLER, the voice handler.
-
 ---
 # Schema
 ## Goal Schema
@@ -143,7 +141,7 @@ Endpoint: \[Post\] BACKEND/stt/save_convo
 
 **Response body**
 
-No response body. Should return status code 200 on success.
+No response body. Should return status code 204 on success.
 
 ---
 # Third Party APIs

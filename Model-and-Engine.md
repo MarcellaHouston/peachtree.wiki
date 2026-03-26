@@ -27,15 +27,16 @@
 - Used for informing the LLM goal guidance
 - Sentiments from voice transcription service are stored in here
 
-### LLM API (Ollama)
+### LLM API (AWS Bedrock using Google Gemma model)
 - Heart of Reach's novel features
 - Using information of a created class and historic user data from the vector database to guide the goal, creating actionable steps, etc.
 - Make automatic micro-adjustments to user goals to make them difficult yet achievable to individual users
 - Parse voice transcript information to backend to be stored for later / adjust goal
 - Summarize week goal progress as weekly recaps, as well as end-of-day check-ins for modifying goal progress, etc.
 
-### Voice Hander
-- Record user voice to send to the transcription API for transcribing
+### Voice Handler
+- Takes audio from frontend and temporarily turns it to a .m4a audio file
+- Sends audio to the transcription API for transcribing
 - Forwards the transcription back to the backend
 
 ### Transcription API (AWS Transcribe)

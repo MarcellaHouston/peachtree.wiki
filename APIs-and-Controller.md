@@ -170,10 +170,16 @@ Transcribe:
 ```python
 response = transcribe.start_transcription_job(
 	TranscriptionJobName='MyTranscriptionJob',
-	Media={'MediaFileUri': 's3://your-bucket-name/audio-file.mp3'},
+	Media={'MediaFileUri': 's3://your-bucket-name/audio-file.m4a'},
 	MediaFormat='mp3',
 	LanguageCode='en-US'
 )
 ```
+
+# Amazon S3
+
+Amazon S3, or Amazon Simple Storage Service, is an object storage service. We will use S3 to store our audio files in S3's containers called "lockers" where they can easily be retrieved either by downloading them off of your Amazon S3 bucket through AWS or in your code with
+'s3://{YOUR_BUCKET_NAME}/{AUDIO_FILE_NAME} as seen above in start_transcription_job
+
 
 Furthermore, we will use Google Gemma on AWS Bedrock. API doc will be written out when available.

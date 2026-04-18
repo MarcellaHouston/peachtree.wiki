@@ -20,4 +20,4 @@ To get started with Reach, follow these steps:
 
 Clone the Project: Clone this repository to your mac by running the following command:
 
-''' git clone https://github.com/MarcellaHouston/peachtree '''
+``` git clone https://github.com/MarcellaHouston/peachtree ```

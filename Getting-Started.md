@@ -18,7 +18,7 @@ Before development, make sure to follow the instructions for [Getting Started wi
 
 To get started with Reach, follow these steps:
 
-## Obtain Reach source code
+## Obtain Reach Source Code
 
 Navigate to your preferred directory on your Mac
 ```bash

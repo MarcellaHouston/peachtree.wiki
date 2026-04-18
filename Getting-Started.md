@@ -8,7 +8,7 @@
 - [ChromaDB](https://docs.trychroma.com/docs/overview/getting-started)
 
 ## SDKs
-- N/A
+- iOS SDK
 
 ## APIs
 - [AWS Transcribe](https://aws.amazon.com/transcribe/)

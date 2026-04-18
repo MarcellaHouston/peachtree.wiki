@@ -35,7 +35,7 @@ Navigate to the project directory
 cd peachtree 
 ```
 
-## Edit this title - backend additions, running environment, installing dependencies, etc
+## Edit this title - backend server, running environment, installing dependencies, etc
 *This is assuming the user is now in the correct root project directory (peachtree) that includes the src folder*
 
 ```bash

@@ -62,6 +62,5 @@ Before you can successfully run this app, you will need to correctly set microph
 Now you can successfully run the app, making sure to select a compatible device from the top of the page, such as an iOS 17 pro.
 
 
-
-
+Happy goal setting!
 

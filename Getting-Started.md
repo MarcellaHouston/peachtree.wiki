@@ -14,3 +14,10 @@
 - [AWS Transcribe](https://aws.amazon.com/transcribe/)
 
 # Build and Run
+Before development, make sure to follow the instructions for [Getting Started wiht iOS Development (https://reactive.eecs.umich.edu/asns/getting-started-ios#getting-started-with-ios-development).
+
+To get started with Reach, follow these steps:
+
+Clone the Project: Clone this repository to your mac by running the following command:
+
+'''git clone https://github.com/MarcellaHouston/peachtree'''

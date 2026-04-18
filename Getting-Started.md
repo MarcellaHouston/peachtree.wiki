@@ -14,7 +14,7 @@
 - [AWS Transcribe](https://aws.amazon.com/transcribe/)
 
 # Build and Run
-Before development, make sure to follow the instructions for [hi](http://reactive.eecs.umich.edu/asns/getting-started-ios-sans-mac)
+Before development, make sure to follow the instructions for [Getting Started with iOS Development](http://reactive.eecs.umich.edu/asns/getting-started-ios-sans-mac)
 
 To get started with Reach, follow these steps:
 

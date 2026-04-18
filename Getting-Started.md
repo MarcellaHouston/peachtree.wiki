@@ -18,7 +18,7 @@ Before development, make sure to follow the instructions for [Getting Started wi
 
 To get started with Reach, follow these steps:
 
-## Clone the app source code
+## Obtain Reach source code
 
 Navigate to your preferred directory on your Mac
 ```bash
@@ -32,10 +32,18 @@ git clone https://github.com/MarcellaHouston/peachtree
 
 Navigate to the project directory 
 ```bash
-cd Reach 
+cd peachtree 
 ```
 
-## *Edit this - backend additions, running environment, installing dependencies, anything else*
+## Edit this title - backend additions, running environment, installing dependencies, etc
+*This is assuming the user is now in the correct root project directory (peachtree) that includes the src folder*
+
+```bash
+Sample terminal command
+```
+.
+.
+.
 
 ## Running the app on Xcode 
 

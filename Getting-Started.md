@@ -8,7 +8,7 @@
 - [ChromaDB](https://docs.trychroma.com/docs/overview/getting-started)
 
 ## SDKs
-- iOS SDK
+- iOS SDK (included with Xcode 26)
 
 ## APIs
 - [AWS Transcribe](https://aws.amazon.com/transcribe/)

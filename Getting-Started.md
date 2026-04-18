@@ -12,3 +12,5 @@
 
 ## APIs
 - [AWS Transcribe](https://aws.amazon.com/transcribe/)
+
+#Build and Run

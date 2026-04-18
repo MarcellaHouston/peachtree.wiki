@@ -45,7 +45,7 @@ Sample terminal command
 .
 .
 
-## Running the App on Xcode 
+## Running Reach on Xcode 
 
 Open Xcode and create a new project, as per [iOS Development instructions](https://reactive.eecs.umich.edu/asns/getting-started-ios#getting-started-with-ios-development). Select "app", then press "next".
 

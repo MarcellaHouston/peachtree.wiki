@@ -8,8 +8,10 @@
 **Github Repository: [here](https://github.com/MarcellaHouston/peachtree)**
 
 
-# UI/UX Design Updates:
+# UI/UX Design:
 
+
+#Design Updates:
 
 ### Today’s Tasks Screen
 

@@ -556,31 +556,35 @@ https://docs.trychroma.com/
 # API Code Snippet Examples
 
 Initialize Boto3:
+```python
 import boto3
 s3_client = boto3.client('s3')
 transcribe = boto3.client('transcribe', region_name='your-region')
-
+```
 
 
 S3 upload:
+```python
 s3_client.upload_file(
 	Filename=LOCAL_FILE_PATH,
 	Bucket=BUCKET_NAME,
 	Key=S3_OBJECT_KEY
 )
-
+```
 
 
 AWS Transcription:
+```python
 response = transcribe.start_transcription_job(
 	TranscriptionJobName='MyTranscriptionJob',
 	Media={'MediaFileUri': 's3://your-bucket-name/audio-file.mp3'},
 	MediaFormat='mp3',
 	LanguageCode='en-US'
 )
-
+```
 
 AWS Bedrock:
+```python
 response = bedrock_client.converse(
         modelId=model_id,
         messages=messages,
@@ -588,3 +592,4 @@ response = bedrock_client.converse(
         inferenceConfig=inference_config
     )
 
+```

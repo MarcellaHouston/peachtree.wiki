@@ -11,7 +11,9 @@
 
 ### Today’s Tasks Screen
 ### Goals Screen
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 17 56 00" src="https://github.com/user-attachments/assets/41a43b15-d782-4469-b9d9-e58e78f59e88" />
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 17 56 00" src="https://github.com/user-attachments/assets/e5158054-a641-4033-9467-b13182a94fb9" />
+
+
 #### Goal Guidance Screen
 #### Edit Goals Screen
 #### Create New Goal Screen

@@ -1,6 +1,6 @@
-## 3rd Party Tools
-- [Ollama](https://ollama.com/)
-- [AWS](https://aws.amazon.com/)
+## 3rd Party Tools and APIs
+- [Amazon Transcribe](https://aws.amazon.com/transcribe/getting-started)
+- [Amazon Bedrock](https://aws.amazon.com/bedrock/getting-started/)
 
 ## Libraries
 - [Flask](https://flask.palletsprojects.com/en/stable/)
@@ -9,9 +9,6 @@
 
 ## SDKs
 - iOS SDK (included with Xcode 26)
-
-## APIs
-- [AWS Transcribe](https://aws.amazon.com/transcribe/)
 
 # Build and Run
 Before development, make sure to follow the instructions for [Getting Started with iOS Development](https://reactive.eecs.umich.edu/asns/getting-started-ios#getting-started-with-ios-development)

@@ -471,18 +471,18 @@ Amazon Bedrock is a service that provides secure access to high-performing AI mo
 
 **system**
 * text - instructions or context given to the model about the task it should perform or persona it should adopt when responding
-python
+```python
 [
     {
         "text": "You are an app that creates play lists for a radio station that plays rock and pop music. Only return song names and the artist. "
     }
 ]
-
+```
 
 **messages**
 * role - defines whether the message is from the user or assistant (the model response)
 * content - defines the content in the prompt.
-python
+```python
 {
     "role": "user",
     "content": [
@@ -491,7 +491,7 @@ python
         }
     ]
 }
-
+```
 
 **inferenceConfig**
 

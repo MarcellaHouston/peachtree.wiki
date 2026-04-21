@@ -9,17 +9,17 @@
 
 # UI/UX Design:
 
-### Today’s Tasks Screen/Daily Digest
-<img width="251" height="512" alt="Today&#39;sTaskView" src="https://github.com/user-attachments/assets/140d5c03-bdcd-4c9d-bd7a-5eac428f9ce7" />
+### Today’s Tasks Screen/Daily Goal Digest
+<img width="136" height="291" alt="Screenshot 2026-04-21 at 18 28 38" src="https://github.com/user-attachments/assets/a5415374-1fd6-4837-b33e-8f3ad8f9335a" />
 
 ### Create Goals Flow
-<img width="251" height="512" alt="CreateGoalsView" src="https://github.com/user-attachments/assets/181cf9c0-e215-47c4-8f4c-326bd583771a" />
+<img width="502" height="508" alt="Screenshot 2026-04-21 at 18 28 15" src="https://github.com/user-attachments/assets/26c14dfe-9c4a-4edb-9453-25bd9d6a7c0a" />
 
 ### Edit Goals View
-<img width="447" height="512" alt="EditGoalsFlow" src="https://github.com/user-attachments/assets/909304fb-d957-495a-81c9-50baff1fe251" />
+<img width="507" height="564" alt="Screenshot 2026-04-21 at 18 29 10" src="https://github.com/user-attachments/assets/a7faf476-7bcc-4108-9ea0-2e69f1055dc1" />
 
 ### LLM Goal Guidance Flow
-<img width="512" height="133" alt="LLM Goal Guidance Flow" src="https://github.com/user-attachments/assets/5748b472-93fe-4d9c-95a0-955e76b295bc" />
+<img width="581" height="189" alt="Screenshot 2026-04-21 at 18 29 20" src="https://github.com/user-attachments/assets/1e3af97b-8d7a-477f-9c7f-08cf5c83d928" />
 
 ### Weekly Recap Screen
 <img width="512" height="285" alt="WeeklyRecapFlow" src="https://github.com/user-attachments/assets/55e18b84-7f28-426d-a23f-f007f4a77e8c" />

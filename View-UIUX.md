@@ -1,6 +1,6 @@
 # UI/UX Flow Map:
 
-<img width="100%" height="100%" alt="Screenshot 2026-03-26 at 10 19 21 AM" src="https://github.com/user-attachments/assets/56253cb2-4dcc-42e7-ab6b-d9e411bc4a64" />
+<img width="25%%" height="25%%" alt="Screenshot 2026-03-26 at 10 19 21 AM" src="https://github.com/user-attachments/assets/56253cb2-4dcc-42e7-ab6b-d9e411bc4a64" />
 
 
 **Figma Prototype: [here](https://www.figma.com/proto/n9e5gUshpEYA![alt](url)Z1AL3POYQq/Peach-Tree-UI-UX-Prototype?node-id=48-534&p=f&t=5HWBoETF1rx0FdZD-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=48%3A534)**

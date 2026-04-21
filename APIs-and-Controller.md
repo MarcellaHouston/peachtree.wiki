@@ -40,8 +40,8 @@ Request and response bodies will all be a string in JSON format, except for STT 
 | rating           | integer | yes      | The Glicko score, or rating of the user. An integer from 1-3150.               |
 | deviation        | float   | yes      | The Glicko rating deviation of the user.                                       |
 | volatility       | float   | yes      | The user's volatility as calculated by the Glicko algorithm.                   |
-| week_schedule    | JSON    | yes      | The user's generated task plan for the current week. Stored as `{"curr_week_start": "YYYY-MM-DD", "monday": [{"task_id": int, "completed": bool}, ...], "tuesday": [...], ..., "sunday": [...]}`. `curr_week_start` is the Sunday that begins the week this schedule belongs to; a rollover to a new Sunday triggers a reassignment of the user's active tasks via `assign_weekly_tasks`. |
-| week_availability| JSON    | yes      | The user's availability for scheduling, set during onboarding. A mapping of lowercase day names to hours available that day, e.g. `{"monday": 3, "wednesday": 2, "friday": 4}`. Only listed days are considered available when distributing tasks; unlisted days are skipped entirely during weekly assignment. |
+| week_schedule    | JSON    | yes      | The user's generated task plan for the current week. Stored as {"curr_week_start": "YYYY-MM-DD", "monday": [{"task_id": int, "completed": bool}, ...], "tuesday": [...], ..., "sunday": [...]}. curr_week_start is the Sunday that begins the week this schedule belongs to; a rollover to a new Sunday triggers a reassignment of the user's active tasks via assign_weekly_tasks. |
+| week_availability| JSON    | yes      | The user's availability for scheduling, set during onboarding. A mapping of lowercase day names to hours available that day, e.g. {"monday": 3, "wednesday": 2, "friday": 4}. Only listed days are considered available when distributing tasks; unlisted days are skipped entirely during weekly assignment. |
 
 ---
 # Header Conventions
@@ -50,10 +50,10 @@ Two user-identifying headers are used across the API:
 
 | Header    | Type    | Purpose                                                                             |
 | --------- | ------- | ----------------------------------------------------------------------------------- |
-| User-ID   | integer | The user's internal SQL row id. Used for authentication via `get_user_token(int)`. |
-| Username  | string  | The user's username string. Only required on **audio endpoints** (raw-binary bodies can't carry a JSON `user_id`). For all non-audio endpoints, the username is passed as `user_id` in the JSON body instead. |
+| User-ID   | integer | The user's internal SQL row id. Used for authentication via get_user_token(int). |
+| Username  | string  | The user's username string. Only required on audio endpoints (raw-binary bodies can't carry a JSON user_id). For all non-audio endpoints, the username is passed as user_id in the JSON body instead. |
 
-Standard auth header is `Authorization` (bearer token). All authenticated endpoints require both `User-ID` and `Authorization`.
+Standard auth header is Authorization (bearer token). All authenticated endpoints require both User-ID and Authorization.
 
 ---
 # CRUD API
@@ -78,7 +78,7 @@ Note: default behavior will return goals for the past 7 days.
 | -------- | ------ | ------------------------------------------------------------------------------- |
 | goals    | array  | List of goal objects in Goal Schema format, filtered to the requesting user.    |
 | new_week | bool   | True if the Sunday rollover triggered a weekly reassignment on this request.    |
-| schedule | object | The user's current `week_schedule` JSON (see User Schema).                      |
+| schedule | object | The user's current week_schedule JSON (see User Schema).                      |
 
 
 ## Create user goals
@@ -90,7 +90,7 @@ Endpoint: \[Post\] BACKEND/goals/create
 | Key     | Type   | Required | Description                                                     |
 | ------- | ------ | -------- | --------------------------------------------------------------- |
 | goal    | object | yes      | JSON object of goal to create (Goal Schema).                    |
-| user_id | string | yes      | Username of the owning user (must also be set inside `goal`).   |
+| user_id | string | yes      | Username of the owning user (must also be set inside goal).   |
 
 **Response body**
 
@@ -176,14 +176,14 @@ Called by the frontend on app startup. Checks whether the user has rolled into a
 | Key      | Type   | Description                                                                  |
 | -------- | ------ | ---------------------------------------------------------------------------- |
 | new_week | bool   | True if this call triggered a reassignment, False if the week was unchanged. |
-| schedule | object | The current `week_schedule` JSON (see User Schema).                          |
+| schedule | object | The current week_schedule JSON (see User Schema).                          |
 
 
 ## Get Today's Tasks
 
 Endpoint: \[Post\] BACKEND/daily_goal_digest
 
-Returns today's task list from the user's current `week_schedule`, each paired with its parent goal name.
+Returns today's task list from the user's current week_schedule, each paired with its parent goal name.
 
 **Request body**
 
@@ -195,22 +195,22 @@ Returns today's task list from the user's current `week_schedule`, each paired w
 
 | Key   | Type   | Description                                                                                             |
 | ----- | ------ | ------------------------------------------------------------------------------------------------------- |
-| day   | string | Today's lowercase day name (e.g. `"monday"`).                                                           |
-| tasks | array  | List of `{task_id, task, goal_name, completed}` entries for today.                                      |
+| day   | string | Today's lowercase day name (e.g. "monday").                                                           |
+| tasks | array  | List of {task_id, task, goal_name, completed} entries for today.                                      |
 
 
 ## Receive Suggestions
 
 Endpoint: \[Post\] BACKEND/receive_suggestions
 
-Applies an LLM-suggested set of goal changes (e.g. from `/weekly_recap` or `/goal_guidance`) and reassigns the user's weekly schedule.
+Applies an LLM-suggested set of goal changes (e.g. from /weekly_recap or /goal_guidance) and reassigns the user's weekly schedule.
 
 **Request body**
 
 | Key     | Type   | Required | Description                                                                                           |
 | ------- | ------ | -------- | ----------------------------------------------------------------------------------------------------- |
 | user_id | string | yes      | Username of the user.                                                                                 |
-| changes | array  | yes      | Non-empty list of change objects. Each must include `goal_id`; may include `name`, `end_date`, `difficulty`, `days_of_week`. Unknown fields are ignored. |
+| changes | array  | yes      | Non-empty list of change objects. Each must include goal_id; may include name, end_date, difficulty, days_of_week. Unknown fields are ignored. |
 
 **Response body**
 
@@ -221,7 +221,7 @@ No response body. Refer to status code for success status (204).
 
 Endpoint: \[Get\] BACKEND/weekly_recap
 
-Computes last-week completion stats and asks the LLM (`GENERATE_WEEKLY_SUGGESTIONS`) for up to 5 actionable goal changes.
+Computes last-week completion stats and asks the LLM (GENERATE_WEEKLY_SUGGESTIONS) for up to 5 actionable goal changes.
 
 **Request body**
 
@@ -233,7 +233,7 @@ Computes last-week completion stats and asks the LLM (`GENERATE_WEEKLY_SUGGESTIO
 
 | Key               | Type   | Description                                                                                                     |
 | ----------------- | ------ | --------------------------------------------------------------------------------------------------------------- |
-| suggested_changes | array  | Between 2 and 5 proposed changes. Each contains `goal_id`, optional `name` / `end_date` / `difficulty` / `days_of_week`, and a short `summary`. |
+| suggested_changes | array  | Between 2 and 5 proposed changes. Each contains goal_id, optional name / end_date / difficulty / days_of_week, and a short summary. |
 | changes_summary   | string | A second-person (~40 word) summary of the intent behind the proposed changes.                                   |
 
 
@@ -241,16 +241,16 @@ Computes last-week completion stats and asks the LLM (`GENERATE_WEEKLY_SUGGESTIO
 
 Endpoint: \[Post\] BACKEND/goal_guidance
 
-Transcribes a user's spoken reflection on a specific goal, extracts semantics, then asks the LLM (`GENERATE_GUIDANCE_SUGGESTIONS`) for tailored goal changes. This is an **audio endpoint** — see Header Conventions.
+Transcribes a user's spoken reflection on a specific goal, extracts semantics, then asks the LLM (GENERATE_GUIDANCE_SUGGESTIONS) for tailored goal changes. This is an **audio endpoint** — see Header Conventions.
 
 **Request header**
 
 | Key       | Type    | Required | Description                                                                  |
 | --------- | ------- | -------- | ---------------------------------------------------------------------------- |
 | User-ID   | integer | yes      | Internal SQL row id of the user (for auth).                                  |
-| Username  | string  | yes      | Username (used for DB lookups and `LLMClient` context).                      |
+| Username  | string  | yes      | Username (used for DB lookups and LLMClient context).                      |
 | Goal-ID   | integer | yes      | SQL id of the goal being reflected on.                                       |
-| File-Type | string  | yes      | Audio file extension, e.g. `.m4a` or `.wav`.                                 |
+| File-Type | string  | yes      | Audio file extension, e.g. .m4a or .wav.                                 |
 
 **Request body**: Raw binary of audio file.
 
@@ -258,7 +258,7 @@ Transcribes a user's spoken reflection on a specific goal, extracts semantics, t
 
 | Key               | Type   | Description                                                                                                     |
 | ----------------- | ------ | --------------------------------------------------------------------------------------------------------------- |
-| suggested_changes | array  | Between 2 and 5 proposed changes to the goal, same shape as `/weekly_recap`.                                    |
+| suggested_changes | array  | Between 2 and 5 proposed changes to the goal, same shape as /weekly_recap.                                    |
 | changes_summary   | string | Second-person summary of the intent behind the proposed changes.                                                |
 
 
@@ -266,15 +266,15 @@ Transcribes a user's spoken reflection on a specific goal, extracts semantics, t
 
 Endpoint: \[Post\] BACKEND/extract_goal
 
-Transcribes a user's spoken description of a new goal and asks the LLM (`EXTRACT_GOAL_CONTENT`) to pull out structured goal metadata. This is an **audio endpoint** — see Header Conventions.
+Transcribes a user's spoken description of a new goal and asks the LLM (EXTRACT_GOAL_CONTENT) to pull out structured goal metadata. This is an **audio endpoint** — see Header Conventions.
 
 **Request header**
 
 | Key       | Type    | Required | Description                                                                  |
 | --------- | ------- | -------- | ---------------------------------------------------------------------------- |
 | User-ID   | integer | yes      | Internal SQL row id of the user (for auth).                                  |
-| Username  | string  | yes      | Username (used for `LLMClient` context).                                     |
-| File-Type | string  | yes      | Audio file extension, e.g. `.m4a` or `.wav`.                                 |
+| Username  | string  | yes      | Username (used for LLMClient context).                                     |
+| File-Type | string  | yes      | Audio file extension, e.g. .m4a or .wav.                                 |
 
 **Request body**: Raw binary of audio file.
 
@@ -285,10 +285,10 @@ JSON object containing any subset of:
 | Key          | Type   | Description                                                                    |
 | ------------ | ------ | ------------------------------------------------------------------------------ |
 | name         | string | Extracted goal name.                                                           |
-| end_date     | date   | Extracted end date in `YYYY-MM-DD` format (must not be in the past).            |
-| days_of_week | string | Comma-delimited lowercase days, e.g. `"monday,wednesday,friday"`.               |
+| end_date     | date   | Extracted end date in YYYY-MM-DD format (must not be in the past).            |
+| days_of_week | string | Comma-delimited lowercase days, e.g. "monday,wednesday,friday".               |
 
-May be `{}` if nothing extractable was said.
+May be {} if nothing extractable was said.
 
 
 ## Transcribe Audio File
@@ -316,7 +316,7 @@ Raw binary of audio file.
 
 Endpoint: \[Post\] BACKEND/stt/save_convo
 
-Saves the transcription's talking points into ChromaDB for future RAG retrieval. The endpoint calls the LLM (`GENERATE_TALKING_POINTS`) to extract per-point summaries, then stores each in the `talking_points` Chroma collection.
+Saves the transcription's talking points into ChromaDB for future RAG retrieval. The endpoint calls the LLM (GENERATE_TALKING_POINTS) to extract per-point summaries, then stores each in the talking_points Chroma collection.
 
 **Request body**
 
@@ -471,18 +471,18 @@ Amazon Bedrock is a service that provides secure access to high-performing AI mo
 
 **system**
 * text - instructions or context given to the model about the task it should perform or persona it should adopt when responding
-```python
+python
 [
     {
         "text": "You are an app that creates play lists for a radio station that plays rock and pop music. Only return song names and the artist. "
     }
 ]
-```
+
 
 **messages**
 * role - defines whether the message is from the user or assistant (the model response)
 * content - defines the content in the prompt.
-```python
+python
 {
     "role": "user",
     "content": [
@@ -491,7 +491,7 @@ Amazon Bedrock is a service that provides secure access to high-performing AI mo
         }
     ]
 }
-```
+
 
 **inferenceConfig**
 
@@ -512,21 +512,21 @@ https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference-call
 
 ## ChromaDB
 
-ChromaDB is an open-source, local-first vector database. Reach runs ChromaDB as a `PersistentClient` rooted at `./chroma_db` and uses it to power per-user RAG (retrieval-augmented generation) for the Bedrock LLM. Talking points — short, semantically-meaningful summaries the LLM extracts from a user's daily reflections — are stored as documents with sentence-transformer embeddings (`all-MiniLM-L6-v2`, cosine distance). When the LLM later needs context about the user to generate tasks or suggestions, it queries ChromaDB by topic to pull back the most relevant talking points plus all of the user's static traits.
+ChromaDB is an open-source, local-first vector database. Reach runs ChromaDB as a PersistentClient rooted at ./chroma_db and uses it to power per-user RAG (retrieval-augmented generation) for the Bedrock LLM. Talking points — short, semantically-meaningful summaries the LLM extracts from a user's daily reflections — are stored as documents with sentence-transformer embeddings (all-MiniLM-L6-v2, cosine distance). When the LLM later needs context about the user to generate tasks or suggestions, it queries ChromaDB by topic to pull back the most relevant talking points plus all of the user's static traits.
 
 Talking points have two lifetimes:
-* **Non-static** entries expire at `end_timestamp` and are excluded from queries once expired. They compete for the top-`n_results` slots during semantic search.
-* **Static traits** (e.g. "user has a broken ankle", "user prefers morning workouts") are permanent user facts. They use `end_timestamp=253402300799` (year 9999) and are always returned from queries, never crowded out by `n_results`.
+* Non-static entries expire at end_timestamp and are excluded from queries once expired. They compete for the top-n_results slots during semantic search.
+* Static traits (e.g. "user has a broken ankle", "user prefers morning workouts") are permanent user facts. They use end_timestamp=253402300799 (year 9999) and are always returned from queries, never crowded out by n_results.
 
-Collection name: `talking_points`. Document metadata: `user_id`, `verbose_summary`, `static_trait` (bool), `end_timestamp` (UNIX seconds).
+Collection name: talking_points. Document metadata: user_id, verbose_summary, static_trait (bool), end_timestamp (UNIX seconds).
 
 ChromaDB is **not** exposed as HTTP endpoints. It is accessed only from inside the backend:
-* Writes — `/stt/save_convo` calls `store_talking_point` once per LLM-extracted point.
-* Reads — the `LLMClient` (see `bedrock/llm.py`) queries the collection during generation to inject RAG context into the LLM prompt.
+* Writes — /stt/save_convo calls store_talking_point once per LLM-extracted point.
+* Reads — the LLMClient (see bedrock/llm.py) queries the collection during generation to inject RAG context into the LLM prompt.
 
 **Module API**
 
-`store_talking_point(user_id, document, verbose_summary, static_trait, end_timestamp)` — writes one talking point and returns its UUID. Source: [chromaDB/chroma_db.py:29](src/backend/chromaDB/chroma_db.py#L29).
+store_talking_point(user_id, document, verbose_summary, static_trait, end_timestamp) - writes one talking point and returns its UUID. Source: src/backend/chromaDB/chroma_db.py:29.
 
 | Key              | Type    | Description                                                                           |
 | ---------------- | ------- | ------------------------------------------------------------------------------------- |
@@ -534,9 +534,9 @@ ChromaDB is **not** exposed as HTTP endpoints. It is accessed only from inside t
 | document         | string  | Short LLM-generated summary; embedded for semantic search.                            |
 | verbose_summary  | string  | Full retelling of the talking point (surfaced to the user / LLM alongside the match). |
 | static_trait     | bool    | True if the fact is permanent (always returned, uses year-9999 expiry).               |
-| end_timestamp    | integer | UNIX seconds; past values exclude the point from queries when `check_end_timestamp`.  |
+| end_timestamp    | integer | UNIX seconds; past values exclude the point from queries when check_end_timestamp.  |
 
-`query(query_text, user_id=None, check_end_timestamp=True, n_results=5)` — semantic search. Returns top-`n_results` non-static matches plus **all** static traits for the user. Source: [chromaDB/chroma_db.py:66](src/backend/chromaDB/chroma_db.py#L66).
+query(query_text, user_id=None, check_end_timestamp=True, n_results=5) - semantic search. Returns top-n_results non-static matches plus all static traits for the user. Source: src/backend/chromaDB/chroma_db.py:66.
 
 | Key                   | Type    | Description                                                                         |
 | --------------------- | ------- | ----------------------------------------------------------------------------------- |
@@ -545,7 +545,7 @@ ChromaDB is **not** exposed as HTTP endpoints. It is accessed only from inside t
 | check_end_timestamp   | bool    | If True (default), exclude expired points.                                          |
 | n_results             | integer | Number of top non-static matches to return (default 5). Static traits are unlimited. |
 
-Returns `(results_dict, num_non_static)`. `results_dict` contains `ids`, `documents`, `metadatas`, `distances`. Static-trait entries have `distance=None` because they are fetched via `get()`, not `query()`.
+Returns (results_dict, num_non_static). results_dict contains ids, documents, metadatas, distances. Static-trait entries have distance=None because they are fetched via get(), not query().
 
 **Documentation**
 
@@ -556,35 +556,31 @@ https://docs.trychroma.com/
 # API Code Snippet Examples
 
 Initialize Boto3:
-```python
 import boto3
 s3_client = boto3.client('s3')
 transcribe = boto3.client('transcribe', region_name='your-region')
-```
+
 
 
 S3 upload:
-```python
 s3_client.upload_file(
 	Filename=LOCAL_FILE_PATH,
 	Bucket=BUCKET_NAME,
 	Key=S3_OBJECT_KEY
 )
-```
+
 
 
 AWS Transcription:
-```python
 response = transcribe.start_transcription_job(
 	TranscriptionJobName='MyTranscriptionJob',
 	Media={'MediaFileUri': 's3://your-bucket-name/audio-file.mp3'},
 	MediaFormat='mp3',
 	LanguageCode='en-US'
 )
-```
+
 
 AWS Bedrock:
-```python
 response = bedrock_client.converse(
         modelId=model_id,
         messages=messages,
@@ -592,4 +588,3 @@ response = bedrock_client.converse(
         inferenceConfig=inference_config
     )
 
-```

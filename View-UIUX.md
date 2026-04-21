@@ -10,7 +10,7 @@
 # UI/UX Design:
 
 ### Today’s Tasks Screen/Daily Goal Digest
-<img width="136" height="291" alt="Screenshot 2026-04-21 at 18 28 38" src="https://github.com/user-attachments/assets/a5415374-1fd6-4837-b33e-8f3ad8f9335a" />
+<img width="100%" height="100%" alt="Screenshot 2026-04-21 at 18 28 38" src="https://github.com/user-attachments/assets/a5415374-1fd6-4837-b33e-8f3ad8f9335a" />
 
 ### Create Goals Flow
 <img width="502" height="508" alt="Screenshot 2026-04-21 at 18 28 15" src="https://github.com/user-attachments/assets/26c14dfe-9c4a-4edb-9453-25bd9d6a7c0a" />

@@ -24,6 +24,7 @@
 
 
 #### Create New Goal Screen
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 18 22" src="https://github.com/user-attachments/assets/0c67a393-2189-4dd3-ab6f-6645316e5c4b" />
 
 #### Goal Guidance Pop Up
 <img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 16 07" src="https://github.com/user-attachments/assets/631f411b-37ce-4b92-8433-b5707754d2a4" />

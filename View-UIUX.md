@@ -19,13 +19,13 @@
 <img width="507" height="564" alt="Screenshot 2026-04-21 at 18 29 10" src="https://github.com/user-attachments/assets/a7faf476-7bcc-4108-9ea0-2e69f1055dc1" />
 
 ### LLM Goal Guidance Flow
-<img width="581" height="189" alt="Screenshot 2026-04-21 at 18 29 20" src="https://github.com/user-attachments/assets/1e3af97b-8d7a-477f-9c7f-08cf5c83d928" />
+<img width="1316" height="364" alt="Screenshot 2026-04-21 at 18 38 47" src="https://github.com/user-attachments/assets/b71f0eeb-60f9-4dfb-93de-1d97d6d69b64" />
 
 ### Weekly Recap Screen
-<img width="805" height="429" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/694b3109-0192-4ee5-a44f-f4abe2d4a24d" />
+<img width="50%" height="50%" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/694b3109-0192-4ee5-a44f-f4abe2d4a24d" />
 
 ### End of Day Check-in Screen
-<img width="805" height="429" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/2235fb95-5dd7-464a-92c6-bba18262690e" />
+<img width="50%" height="50%" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/2235fb95-5dd7-464a-92c6-bba18262690e" />
 
 
 ### Demo/Tutorial Flow

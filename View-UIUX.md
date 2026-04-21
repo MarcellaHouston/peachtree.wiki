@@ -22,10 +22,11 @@
 <img width="581" height="189" alt="Screenshot 2026-04-21 at 18 29 20" src="https://github.com/user-attachments/assets/1e3af97b-8d7a-477f-9c7f-08cf5c83d928" />
 
 ### Weekly Recap Screen
-<img width="512" height="285" alt="WeeklyRecapFlow" src="https://github.com/user-attachments/assets/55e18b84-7f28-426d-a23f-f007f4a77e8c" />
+<img width="805" height="429" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/694b3109-0192-4ee5-a44f-f4abe2d4a24d" />
 
 ### End of Day Check-in Screen
-<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 43" src="https://github.com/user-attachments/assets/98d5d636-2157-4d0c-80ab-42b1b5da5ca7" />
+<img width="805" height="429" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/2235fb95-5dd7-464a-92c6-bba18262690e" />
+
 
 ### Demo/Tutorial Flow
 

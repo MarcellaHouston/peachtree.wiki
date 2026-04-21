@@ -16,16 +16,19 @@
 <img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 17 56 00" src="https://github.com/user-attachments/assets/e5158054-a641-4033-9467-b13182a94fb9" />
 
 
-#### Goal Guidance Screen
+#### Goals Screen w/ Guidance
 <img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 14" src="https://github.com/user-attachments/assets/de56b7f3-5c6d-4cb0-a509-fe15d4772222" />
 
 #### Edit Goals Screen
 
 
 #### Create New Goal Screen
-#### Goal Guidance Pop-up
+#### Goal Guidance
+<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 16 07" src="https://github.com/user-attachments/assets/631f411b-37ce-4b92-8433-b5707754d2a4" />
+
+
 ### Weekly Recap Screen
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 26" src="https://github.com/user-attachments/assets/0abcb790-f676-4786-bc72-5afa6c15e352" />
+<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 26" src="https://github.com/user-attachments/assets/0abcb790-f676-4786-bc72-5afa6c15e352" />
 
 #### Confirmation Screen to Accept/Decline Weekly Recap Suggestions
 <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 36" src="https://github.com/user-attachments/assets/e44c2e15-31c7-4b1e-aede-d922a4f4cbd0" />

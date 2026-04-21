@@ -15,16 +15,14 @@
 ### Goals Screen
 <img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 17 56 00" src="https://github.com/user-attachments/assets/e5158054-a641-4033-9467-b13182a94fb9" />
 
-
 #### Goals Screen w/ Guidance
 <img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 14" src="https://github.com/user-attachments/assets/de56b7f3-5c6d-4cb0-a509-fe15d4772222" />
 
+#### Create New Goal Screen
+<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 18 22" src="https://github.com/user-attachments/assets/0c67a393-2189-4dd3-ab6f-6645316e5c4b" />
+
 #### Edit Goals Screen
 <img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 16 00" src="https://github.com/user-attachments/assets/03a0b6b0-e0e2-42da-b2e7-0b6c062694ab" />
-
-
-#### Create New Goal Screen
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 18 22" src="https://github.com/user-attachments/assets/0c67a393-2189-4dd3-ab6f-6645316e5c4b" />
 
 #### Goal Guidance Pop Up
 <img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 16 07" src="https://github.com/user-attachments/assets/631f411b-37ce-4b92-8433-b5707754d2a4" />

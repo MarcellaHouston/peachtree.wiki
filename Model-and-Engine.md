@@ -2,7 +2,8 @@
 <img width="3840" height="auto" alt="image" src="https://github.com/user-attachments/assets/664a9fb7-a235-4c7f-99c2-e50908787db6" />
 
 # Engine Architecture
-<img width="780" height="auto" alt="enginearch white" src="https://github.com/user-attachments/assets/947d26b1-2ed4-4510-9310-bcb181f3ea4a" />
+<img width="780" height="auto" alt="enginearch white" src="https://github.com/user-attachments/assets/3da8e399-71a7-438a-87a9-32184f520114" />
+
 
 ## Components
 ### Client Frontend (iPhone)

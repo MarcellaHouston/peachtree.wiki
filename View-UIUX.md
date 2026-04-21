@@ -9,32 +9,20 @@
 
 # UI/UX Design:
 
-### Today’s Tasks Screen
-<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 12 33" src="https://github.com/user-attachments/assets/634ed700-1008-43b9-a00c-bc60443f1065" />
+### Today’s Tasks Screen/Daily Digest
+<img width="251" height="512" alt="Today&#39;sTaskView" src="https://github.com/user-attachments/assets/140d5c03-bdcd-4c9d-bd7a-5eac428f9ce7" />
 
-### Goals Screen
-<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 17 56 00" src="https://github.com/user-attachments/assets/e5158054-a641-4033-9467-b13182a94fb9" />
+### Create Goals Flow
+<img width="251" height="512" alt="CreateGoalsView" src="https://github.com/user-attachments/assets/181cf9c0-e215-47c4-8f4c-326bd583771a" />
 
-#### Goals Screen w/ Guidance
-<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 14" src="https://github.com/user-attachments/assets/de56b7f3-5c6d-4cb0-a509-fe15d4772222" />
+### Edit Goals View
+<img width="447" height="512" alt="EditGoalsFlow" src="https://github.com/user-attachments/assets/909304fb-d957-495a-81c9-50baff1fe251" />
 
-#### Create New Goal Screen
-<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 18 22" src="https://github.com/user-attachments/assets/0c67a393-2189-4dd3-ab6f-6645316e5c4b" />
-
-#### Edit Goals Screen
-<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 16 00" src="https://github.com/user-attachments/assets/03a0b6b0-e0e2-42da-b2e7-0b6c062694ab" />
-
-#### Goal Guidance Pop Up
-<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 16 07" src="https://github.com/user-attachments/assets/631f411b-37ce-4b92-8433-b5707754d2a4" />
-
+### LLM Goal Guidance Flow
+<img width="512" height="133" alt="LLM Goal Guidance Flow" src="https://github.com/user-attachments/assets/5748b472-93fe-4d9c-95a0-955e76b295bc" />
 
 ### Weekly Recap Screen
-<img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 26" src="https://github.com/user-attachments/assets/0abcb790-f676-4786-bc72-5afa6c15e352" />
-
-#### Confirmation Screen to Accept/Decline Weekly Recap Suggestions
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 36" src="https://github.com/user-attachments/assets/e44c2e15-31c7-4b1e-aede-d922a4f4cbd0" />
-
-
+<img width="512" height="285" alt="WeeklyRecapFlow" src="https://github.com/user-attachments/assets/55e18b84-7f28-426d-a23f-f007f4a77e8c" />
 
 ### End of Day Check-in Screen
 <img width="25%" height="25%" alt="Simulator Screenshot - iPhone 17 Pro - 2026-04-21 at 18 01 43" src="https://github.com/user-attachments/assets/98d5d636-2157-4d0c-80ab-42b1b5da5ca7" />

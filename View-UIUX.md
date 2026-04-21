@@ -10,6 +10,15 @@
 
 # UI/UX Design:
 
+### Today’s Tasks Screen
+### Goals Screen
+#### Goal Guidance Screen
+#### Edit Goals Screen
+#### Create New Goal Screen
+#### Goal Guidance Pop-up
+### Weekly Recap Screen
+### End of Day Check-in Screen
+
 
 # Design Updates:
 

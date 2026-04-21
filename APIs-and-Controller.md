@@ -196,11 +196,192 @@ Endpoint: \[Post\] BACKEND/stt/save_convo
 No response body. Refer to status code for success status.
 
 ---
+# Auth Endpoints
+
+## Login
+
+Endpoint: \[Post\]BACKEND/login
+
+**Request body**
+
+| Key     | Type   | Required | Description                  |
+| ------- | ------ | -------- | ---------------------------- |
+| username| string | yes      | Username inputted by user from frontend.|
+| password| string | yes      | Password inputted by user from frontend.|
+
+**Response body**
+
+| Key           | Type   | Description                                |
+| ------------- | ------ | ------------------------------------------ |
+| User-ID       | integer| integer id of the user corresponding to the user's id in the SQL database.    |
+| user_id       | string | The username of the user as stored in the SQL database.|
+| Authorization | string | The authorization token of the user, which will be used for as long as the user remains logged in. |
+
+**JSON Response Codes**
+
+| Code | Description                              |
+| ---- | ---------------------------------------- |
+| 200  | User successfully logged in.             |
+| 400  | Username or password missing from request body. |
+| 401  | User-inputted password didn't match the password stored in the SQL database. |
+
+## Signup
+
+**Request body**
+
+| Key     | Type   | Required | Description                  |
+| ------- | ------ | -------- | ---------------------------- |
+| username| string | yes      | Username inputted by user from frontend.|
+| password| string | yes      | Password inputted by user from frontend.|
+
+**Response body**
+
+| Key           | Type   | Description                                |
+| ------------- | ------ | ------------------------------------------ |
+| User-ID       | integer| integer id of the user corresponding to the user's id in the SQL database.    |
+| user_id       | string | The username of the user as stored in the SQL database.|
+| Authorization | string | The authorization token of the user, which will be used for as long as the user remains logged in. |
+
+**JSON Response Codes**
+
+| Code | Description                              |
+| ---- | ---------------------------------------- |
+| 200  | User successfully logged in.             |
+| 400  | Username or password missing from request body. |
+| 401  | User-inputted password didn't match the password stored in the SQL database. |
+| 409  | The username already exists in the SQL database users table. |
+
+
+---
 # Third Party APIs
 
-We will use the `boto3` package to interact with AWS services. To perform a transcribe, we'll need to upload the audio media file to S3, then point Transcribe to the s3 endpoint. These API calls are not RESTful, so refer to these code snippets for how to perform these actions:
+## Boto3
 
-Initialize:
+Boto3 is the AWS SDK for Python. It's used to create, configure, and manage AWS services. We will use the 'boto3' package to interact with AWS services, including s3, AWS Transcribe, and AWS Bedrock. It is the gateway between Reach's backend code and AWS services.
+
+Documentation: https://docs.aws.amazon.com/boto3/latest/
+
+## S3 
+
+Amazon S3, or Amazon Simple Storage, is an object storage service hosted on AWS. It allows for the storage of data as objects or tabular data within containers called buckets. To store data in S3, first you must create a bucket and specify a name and region. In Reach's case, this region was us-east2, which corresponds to the geographical location of Ohio. Then, you upload the data to that bucket as objects. Each object has a key name, which uniquely identifies it within the bucket. Reach uses general purpose buckets for the purpose of storing audio files in .m4a format, as well as English transcriptions of those audio files. The process starts when the frontend passes the raw binary of an audio file to the backend. Then, the backend converts it to .m4a format, creates a temporary local file path, and passes it into S3, which stores the audio file on the cloud within the S3 bucket.
+
+**Request Parameters**
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| filename | string | The file path of the raw audio file passed from frontend. |
+
+**Source Code**
+
+Uploading an Audio File to S3
+
+https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/src/backend/app.py#L949
+
+https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/src/backend/transcription/aws.py#L24-L37
+
+Deleting an Audio File from S3
+
+https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/src/backend/transcription/aws.py#L40-L43
+
+**Documentation**
+
+https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html
+
+## AWS Transcribe
+
+AWS Transcribe is an automatic speech recognition service that uses machine learning models to convert audio to text. Reach uses its batch transcription feature, which transcribes media files stored in an Amazon S3 bucket. The transcription output is in JSON format. The transcription service works as follows. First, Reach's frontend gives Reach's backend an audio file, where the backend saves it to an S3 bucket. Then, a transcription job is started using boto3, given Reach's S3 bucket. Reach then polls the transcription job intermittently, waiting until the job's status is "COMPLETED". This is the cue that the English transcription has been uploaded to the S3 bucket and is ready to be retrieved by the backend.
+
+**Request Parameters**
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| filename | string | The file path of the raw audio file passed from frontend. |
+
+**Source Code**
+
+Transcription Service
+
+https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/src/backend/app.py#L950
+
+https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/src/backend/transcription/aws.py#L61-L108
+
+
+**Documentation**
+
+https://docs.aws.amazon.com/transcribe/latest/dg/how-it-works.html
+
+https://docs.aws.amazon.com/boto3/latest/reference/services/transcribe/client/get_transcription_job.html
+
+## AWS Bedrock
+
+Amazon Bedrock is a service that provides secure access to high-performing AI models. Reach uses the Google Gemma models in its conversations and prompt generations. Specifically, Reach uses Bedrock's Converse API, which lets Reach create conversations with Amazon Bedrock models. Reach uses these models as agents to help users create, maintain, and modify their personal goals. Specific use cases of the Converse API include:
+* Prompt the model with an overarching goal the user wants to accomplish, and the model will return a collection of generated tasks fit to the user's personal history and the details of the goal.
+* Prompt the model with a transcription of a user's daily reflection, and the model will return a series of important talking points that are relevant for the user's future goals and tasks being achieved.
+*  Prompt the model with a user's voice message, and the model will return a brief summary of what the user said.
+* Prompt the model with data about how a user performed at their goals and tasks over the past week, and the model will return with a summary of how the user performed and potential, personalized changes a user can make to perform more efficiently and effectively.
+* Prompt the model with data of how a user has performed at a specific goal over a period of time, and the model will return with an updated weekly schedule that will better fit the user's needs, whether it be toning down the user's schedule or ramping it up.
+* Prompt the model with a transcription of a user's voice message, and the model will return a queryable string encompassing the talking points of the message, as well as a second-person rendition of the semantic output for the user to read.
+* Prompt the model with a transcription of a user's voice message, and the model will return key goal metadata from the transcription.
+
+**Request Parameters**
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| modelId | string | Which LLM model you want to converse with. |
+| system  | list   | Contains system instructions that tell the model how to respond to the user's prompts. |
+| messages | list  | Contains the user's prompt for the LLM model. |
+| inferenceConfig | dict | Contains various inference parameters which influence the LLM model's response generation. |
+
+**Parameters Explained**
+
+**system**
+* text - instructions or context given to the model about the task it should perform or persona it should adopt when responding
+```python
+[
+    {
+        "text": "You are an app that creates play lists for a radio station that plays rock and pop music. Only return song names and the artist. "
+    }
+]
+```
+
+**messages**
+* role - defines whether the message is from the user or assistant (the model response)
+* content - defines the content in the prompt.
+```python
+{
+    "role": "user",
+    "content": [
+        {
+            "text": "string"
+        }
+    ]
+}
+```
+
+**inferenceConfig**
+
+There are more than these, but Reach just uses the following two.
+* maxTokens - the maximum number of tokens allowed in the generated response.
+* temperature - the likelihood of the model selecting higher-probability options while generating a response. Lower values lead to more deterministic responses, and higher values lead to more random responses. Between 0 and 1.
+
+
+**Source Code**
+
+AWS Bedrock Converse API
+
+https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/src/backend/bedrock/llm.py#L34-L96
+
+**Documentation**
+
+https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference-call.html
+
+## ChromaDB
+
+---
+
+# API Code Snippet Examples
+
+Initialize Boto3:
 ```python
 import boto3
 s3_client = boto3.client('s3')
@@ -218,7 +399,7 @@ s3_client.upload_file(
 ```
 
 
-Transcribe:
+AWS Transcription:
 ```python
 response = transcribe.start_transcription_job(
 	TranscriptionJobName='MyTranscriptionJob',
@@ -228,4 +409,13 @@ response = transcribe.start_transcription_job(
 )
 ```
 
-Furthermore, we will use Google Gemma on AWS Bedrock. API doc will be written out when available.
+AWS Bedrock:
+```python
+response = bedrock_client.converse(
+        modelId=model_id,
+        messages=messages,
+        system=system_prompts,
+        inferenceConfig=inference_config
+    )
+
+```

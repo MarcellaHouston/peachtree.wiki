@@ -7,30 +7,158 @@
 
 **Github Repository: [here](https://github.com/MarcellaHouston/peachtree)**
 
-# UI/UX Design:
-
-### Today’s Tasks Screen/Daily Goal Digest
-<img width="136" height="291" alt="Screenshot 2026-04-21 at 18 28 38" src="https://github.com/user-attachments/assets/a5415374-1fd6-4837-b33e-8f3ad8f9335a" />
-
-### Create Goals Flow
-<img width="502" height="508" alt="Screenshot 2026-04-21 at 18 28 15" src="https://github.com/user-attachments/assets/26c14dfe-9c4a-4edb-9453-25bd9d6a7c0a" />
-
-### Edit Goals View
-<img width="507" height="564" alt="Screenshot 2026-04-21 at 18 29 10" src="https://github.com/user-attachments/assets/a7faf476-7bcc-4108-9ea0-2e69f1055dc1" />
-
-### LLM Goal Guidance Flow
-<img width="1316" height="364" alt="Screenshot 2026-04-21 at 18 38 47" src="https://github.com/user-attachments/assets/b71f0eeb-60f9-4dfb-93de-1d97d6d69b64" />
-
-### Weekly Recap Screen
-<img width="50%" height="50%" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/694b3109-0192-4ee5-a44f-f4abe2d4a24d" />
-
-### End of Day Check-in Screen
-<img width="50%" height="50%" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/2235fb95-5dd7-464a-92c6-bba18262690e" />
-
+# Final UI/UX Design:
 
 ### Demo/Tutorial Flow
+A user has limited functionality to try out our app without creating an account. They can create and edit goals and navigate to different tabs, however any other functionality including goal guidance, weekly recaps, and end of day check in requires a user to create an account.
 
-# Design Updates:
+<img width="100%" height="100%" alt="Screenshot 2026-04-21 at 18 58 00" src="https://github.com/user-attachments/assets/d6801058-cb42-42f4-8c7a-88d06ca9720d" />
+
+### Today’s Tasks/Daily Goal Digest View
+
+Assuming the user is now signed in, these tasks are created using the LLM Goal Guidance feature as smaller steps to achieve a user’s goals. Upon opening the app, the user is presented with their tasks for the day. They can interact with this screen and check/uncheck any tasks
+
+<img width="136" height="291" alt="Screenshot 2026-04-21 at 18 28 38" src="https://github.com/user-attachments/assets/a5415374-1fd6-4837-b33e-8f3ad8f9335a" />
+
+#### Github Links
+Frontend Code:
+
+- [Task Layout](https://github.com/MarcellaHouston/peachtree/blob/76a98501d242e574fdb1f10f393068e8bbc06bc1/Reach/Views/TodayTasksView.swift#L75-L187)
+
+- [Task Card](https://github.com/MarcellaHouston/peachtree/blob/76a98501d242e574fdb1f10f393068e8bbc06bc1/Reach/Views/TodayTasksView.swift#L189-L256)
+
+Backend Code:
+
+- [After creating a goal, the backend spawns an LLM Client for the “generate tasks” use case](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/bedrock/llm.py#L177-L380)
+
+- [Which gets saved to the SQL DB and read from the /daily_goal_digest endpoint.](https://github.com/MarcellaHouston/peachtree/blob/76a98501d242e574fdb1f10f393068e8bbc06bc1/src/backend/app.py#L296-L317)
+
+
+### Create Goals View
+Users have two options for filling out goals
+- Manually enter the goal
+- Use speech-to-text (STT) feature to automatically populate the goal form. 
+
+After using STT, users can still edit goal to their liking
+
+<img width="502" height="508" alt="Screenshot 2026-04-21 at 18 28 15" src="https://github.com/user-attachments/assets/26c14dfe-9c4a-4edb-9453-25bd9d6a7c0a" />
+
+#### Github Links
+Frontend Code:
+
+- [Popup with inputs for goal creation](https://github.com/MarcellaHouston/peachtree/blob/a373cdcab5e4c5ce8c22d81601c60aa9d9155206/Reach/Views/NewGoalView.swift#L22-L210)
+
+- [Function to make Create API Call](https://github.com/MarcellaHouston/peachtree/blob/819c35985cb6e4f490e303d3221e10d05549720a/Reach/Models/ApiCall.swift#L103-L115)
+
+Backend Code:
+
+- [API Endpoint for Goal Creations](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/app.py#L120-L201)
+
+### Edit Goals View
+Users can click on goals to bring them to the edit page. Users can adjust, pause, or delete goals on this page. They can also receive goal guidance from the LLM upon request.
+
+<img width="507" height="564" alt="Screenshot 2026-04-21 at 18 29 10" src="https://github.com/user-attachments/assets/a7faf476-7bcc-4108-9ea0-2e69f1055dc1" />
+
+#### Github Links
+
+Frontend Code:
+
+- [Popup with inputs for user to edit goal](https://github.com/MarcellaHouston/peachtree/blob/a373cdcab5e4c5ce8c22d81601c60aa9d9155206/Reach/Views/EditGoalView.swift#L32-L223)
+
+
+- Functions to make [Edit](https://github.com/MarcellaHouston/peachtree/blob/a373cdcab5e4c5ce8c22d81601c60aa9d9155206/Reach/Models/ApiCall.swift#L88-L102
+), [Pause](https://github.com/MarcellaHouston/peachtree/blob/a373cdcab5e4c5ce8c22d81601c60aa9d9155206/Reach/Models/ApiCall.swift#L116-L130), [Delete](https://github.com/MarcellaHouston/peachtree/blob/a373cdcab5e4c5ce8c22d81601c60aa9d9155206/Reach/Models/ApiCall.swift#L131-L146
+) API calls to backend
+
+
+Backend Code:
+
+- API Endpoints for [Edit](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/app.py#L204-L234), [Pause](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/app.py#L237-L247
+), [Delete Goal](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/app.py#L250-L258)
+
+- Database Functions for [Edit](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/sql_db.py#L53-L82
+), [Pause](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/sql_db.py#L84-L128
+), [Delete Goal](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/sql_db.py#L286-L290
+)
+
+### LLM Goal Guidance View
+First screen shown is the edit goal screen. The user scrolls down and taps on the LLM goal guidance icon, which triggers the AI Assisted Goal Guidance Overlay to pop up. Then, the user can press the mic icon and begin to speak. If the is mic pressed again, a summary is provided to the user along with suggestions for changes. The user can select which of the changes they want to implement. Then, the user can save changes. Upon saving, the user is taken back to the goal list, with the updated goal. Note, you can also navigate to LLM Goal Guidance with a pop up that generates after creating a goal, or by pressing the AI button on the main goals screen.
+
+<img width="50%" height="50%" alt="Screenshot 2026-04-21 at 18 38 47" src="https://github.com/user-attachments/assets/b71f0eeb-60f9-4dfb-93de-1d97d6d69b64" />
+
+#### Github Links
+Frontend Code:
+
+- [Goal Guidance Portion of Audio Manager](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/Models/Audiomanager.swift#L228-L241)
+
+- [Goal Guidance Pop-up UI](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/Views/GuidancePopupView.swift#L11-L186)
+
+- Goal Guidance API functions
+
+  - [Add/Remove Mod](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/Models/ApiCall.swift#L41-L53)
+
+  - [Apply Mods](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/Models/ApiCall.swift#L79-L101)
+
+- [Goal Guidance Checkbox](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/UI%20Components/SuggestionCheckbox.swift#L10-L47) & [Toggling Helpers](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/Views/GuidancePopupView.swift#L188-L237)
+
+Backend Code:
+
+- [API Endpoint for goal guidance](https://github.com/MarcellaHouston/peachtree/blob/6f6d02e710373264d0112bdfa8f0fe0257339a55/src/backend/app.py#L668-L781)
+
+- [API Endpoint for receiving suggestions](https://github.com/MarcellaHouston/peachtree/blob/f7917e03eef8559dca8e4b98ff5ad5db086a693a/src/backend/app.py#L599-L645)
+
+- [Prompt](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/src/backend/bedrock/prompts/generate_guidance_suggestions.txt#L1-L13)
+
+### Weekly Recap View
+
+Upon navigating to the weekly recap tab, the user is shown their weekly summary, progress, streaks, and AI suggestions. The user can tap the “+” button to add the AI recommendation. The confirmation popup then displays changes with cancel or save options. If the user selects cancel, they return to Weekly Recap with no changes. If they choose to save, the user then navigates to updated Goals screen -- and should see their changes implemented.
+
+<img width="50%" height="50%" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/694b3109-0192-4ee5-a44f-f4abe2d4a24d" />
+
+#### Github Links
+
+Frontend Code:
+
+- [UI for Weekly Recap](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/Views/WeeklyRecapView.swift#L9-L149)
+
+- [API Function for Fetching Recap from Backend](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/Models/ApiCall.swift#L300-L364)
+
+- [API Functions for implementing LLM Suggestions](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/Reach/Models/ApiCall.swift#L367-L416)
+
+Backend Code:
+
+- [API Endpoint for weekly recap](https://github.com/MarcellaHouston/peachtree/blob/f7917e03eef8559dca8e4b98ff5ad5db086a693a/src/backend/app.py#L648-L737)
+
+- [API Endpoint for receiving suggestions](https://github.com/MarcellaHouston/peachtree/blob/f7917e03eef8559dca8e4b98ff5ad5db086a693a/src/backend/app.py#L599-L645)
+
+- [Prompt](https://github.com/MarcellaHouston/peachtree/blob/1dcf2c5083c01e536d86b76594c85bdb89aa2ccd/src/backend/bedrock/prompts/generate_weekly_suggestions.txt#L1-L16)
+
+### End of Day Check-in Screen
+Once the user presses the moon End of Day icon or the end of day tab on the bottom nav bar, they are taken to the End of Day Check In tab. The user can then begin to speak after pressing the mic icon. The UI displays "listening" underneath the mic as long as audio is being recorded. Once the user presses the mic again, recording stops and a summary is provided. If the user is satisfied with the summary, they can press “looks good." This will take them to a confirmation screen with the same summary underneath. If they choose to "re-record" they are taken back to the initial End of Day Check in screen to record again.
+
+<img width="50%" height="50%" alt="Screenshot 2026-04-21 at 18 30 31" src="https://github.com/user-attachments/assets/2235fb95-5dd7-464a-92c6-bba18262690e" />
+
+#### Github Links
+Frontend Code:
+
+- [End of Day Check-in UI](https://github.com/MarcellaHouston/peachtree/blob/76a98501d242e574fdb1f10f393068e8bbc06bc1/Reach/Views/EODCheckinView.swift#L17-L131)
+
+- [Functions to create a voice recording file](https://github.com/MarcellaHouston/peachtree/blob/bf1ad48f156af03710b9e2cfca5e1853fb44bde5/Reach/Models/Audiomanager.swift#L40-L69)
+
+- [Functions to send audio file to backend](https://github.com/MarcellaHouston/peachtree/blob/04bcd649707d162aaf1b5fdd72e53cc6999de63d/Reach/Models/Audiomanager.swift#L81-L125)
+
+- [Trigger the backend to save the conversation after receiving LLM summary and pressing “looks good”](https://github.com/MarcellaHouston/peachtree/blob/04bcd649707d162aaf1b5fdd72e53cc6999de63d/Reach/Models/Audiomanager.swift#L130-L164)
+
+Backend Code:
+
+- [AWS Transcribe API](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/transcription/aws.py#L61-L107)
+
+- [Parse and Summarize Input: LLM Client created with “summarize transcription” use case](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/bedrock/llm.py#L114-L380)
+
+[Route to save conversation](https://github.com/MarcellaHouston/peachtree/blob/390efc89039b80c44b8f83dbf612fbef01de72f9/src/backend/app.py#L391-L424)
+
+
+# Previous Design Updates:
 
 ### Today’s Tasks Screen
 
